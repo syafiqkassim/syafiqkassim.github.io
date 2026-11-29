@@ -6,7 +6,18 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 27 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Scan and Pay Safely: A Practical Guide to DuitNow QR</title>
+      <link>https://syafiqkassim.github.io/#a-scan-and-pay-safely-duitnow-qr</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-scan-and-pay-safely-duitnow-qr</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>DuitNow QR</category>
+      <category>Scam prevention</category>
+      <category>Cybersecurity</category>
+      <description>Scanning a QR code is quick, but the danger comes from what you do next. Here are simple checks for paying and receiving money safely in Malaysia.</description>
+    </item>
     <item>
       <title>QR Codes in Work Email: How Quishing Gets Past the Filters</title>
       <link>https://syafiqkassim.github.io/#a-qr-codes-in-work-email</link>
