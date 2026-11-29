@@ -8,6 +8,33 @@
 <meta property="og:title" content="Syafiq Kassim, Gtech. | Cybersecurity researcher and IT professional">
 <meta property="og:description" content="PhD researcher at the School of Computing, Universiti Utara Malaysia, working on QR code phishing, AI in cybersecurity and explainable AI. Graduate Technologist (MBOT).">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://syafiqkassim.github.io/">
+<meta property="og:image" content="https://syafiqkassim.github.io/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Syafiq Kassim, Gtech. Cybersecurity researcher: QR code phishing and explainable AI">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://syafiqkassim.github.io/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Syafiq Kassim: articles" href="/feed.xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Syafiq Kassim",
+  "honorificSuffix": "Gtech.",
+  "url": "https://syafiqkassim.github.io/",
+  "image": "https://syafiqkassim.github.io/images/og-image.png",
+  "description": "PhD candidate in Information Technology at the School of Computing, Universiti Utara Malaysia, researching QR code phishing and explainable AI.",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Universiti Utara Malaysia", "url": "https://www.uum.edu.my/" },
+  "knowsAbout": ["QR code phishing", "Cybersecurity", "AI in cybersecurity", "Explainable AI", "IT operations"],
+  "knowsLanguage": ["ms", "en"],
+  "address": { "@type": "PostalAddress", "addressLocality": "Sintok", "addressRegion": "Kedah", "addressCountry": "MY" },
+  "sameAs": ["https://scholar.google.com/citations?user=qszH-ScAAAAJ"]
+}
+</script>
 <meta name="description" content="Syafiq Kassim, Gtech. Cybersecurity researcher and IT professional: PhD candidate in Information Technology at the School of Computing, Universiti Utara Malaysia, researching QR code phishing and explainable AI, with hands-on IT operations experience.">
 <meta name="theme-color" content="#0A0F14">
 <script>
@@ -123,7 +150,7 @@
     :root:not([data-theme="light"]) .theme-btn .moon { display: none; }
   }
   .menu-btn { display: none; }
-  @media (max-width: 900px) {
+  @media (max-width: 1040px) {
     .menu-btn { display: inline-grid; }
     nav { position: absolute; top: 100%; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--line); display: none; }
     nav.open { display: block; }
@@ -410,6 +437,49 @@
   .status { font-size: 0.9375rem; color: var(--muted); min-height: 1.5em; }
   .status.err { color: var(--danger); }
 
+  /* Profile photo (hero), shown once data/profile.json has a photo */
+  .avatar { width: 6.5rem; height: 6.5rem; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); box-shadow: 0 0 0 6px var(--accent-soft), var(--shadow); background: var(--surface-2); }
+  @media (max-width: 560px) { .avatar { width: 5.25rem; height: 5.25rem; } }
+
+  /* Data-driven sub-blocks: education, certifications, skills, PhD journey, publications, talks */
+  .sub { display: grid; gap: 0.85rem; }
+  .timeline { list-style: none; margin: 0 0 0 0.45rem; padding: 0; border-left: 2px solid var(--line); display: grid; }
+  .timeline li { position: relative; padding: 0 0 1.4rem 1.5rem; display: grid; gap: 0.2rem; min-width: 0; }
+  .timeline li:last-child { padding-bottom: 0.25rem; }
+  .timeline li::before { content: ""; position: absolute; left: calc(-0.45rem - 1px); top: 0.3rem; width: 0.8rem; height: 0.8rem; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+  .timeline li.done::before { background: var(--accent); }
+  .timeline li.current::before { background: var(--accent); box-shadow: 0 0 0 5px var(--accent-soft); }
+  .timeline li.planned::before { border-style: dashed; border-color: var(--line-strong); }
+  .tl-when { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); letter-spacing: 0.03em; display: flex; flex-wrap: wrap; gap: 0.3rem 0.6rem; align-items: center; }
+  .tl-title { font-family: var(--display); font-weight: 600; font-size: 1.08rem; line-height: 1.35; overflow-wrap: break-word; }
+  .content .tl-sub { color: var(--muted); font-size: 0.95rem; }
+  .content .tl-note { font-size: 0.93rem; }
+  .st { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; border-radius: 4px; padding: 0.05rem 0.4rem; color: var(--accent); background: var(--accent-soft); }
+  .st.planned { color: var(--muted); background: var(--surface-2); border: 1px dashed var(--line-strong); }
+  .st.current { color: var(--warn); background: color-mix(in srgb, var(--warn) 12%, transparent); }
+  .cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+  .cert { display: grid; gap: 0.35rem; align-content: start; border-top: 3px solid var(--accent); }
+  .cert h3 { font-size: 1.05rem; font-weight: 600; line-height: 1.35; }
+  .cert .issuer { font-family: var(--mono); font-size: 0.78rem; color: var(--accent); }
+  .content .cert .when { font-size: 0.85rem; color: var(--muted); }
+  .cert a { font-size: 0.88rem; justify-self: start; }
+  .skill-groups { display: grid; gap: 1rem; }
+  .skill-group { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0.5rem 1rem; align-items: start; }
+  .skill-group h3 { font-size: 0.95rem; font-weight: 600; padding-top: 0.3rem; }
+  @media (max-width: 560px) { .skill-group { grid-template-columns: 1fr; } }
+  .pub-list { display: grid; gap: 0.75rem; }
+  .pub .p-top { margin-bottom: 0.1rem; }
+  .pub-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.35rem; }
+  .talk-list { list-style: none; margin: 0; padding: 0; display: grid; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
+  .talk-list li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem; padding: 0.9rem 1.25rem; }
+  .talk-list li + li { border-top: 1px dashed var(--line); }
+  .talk-list .t-date { padding-top: 0.15rem; }
+  .talk-list .tk-title { font-weight: 600; overflow-wrap: break-word; }
+  .talk-list .tk-title a { color: inherit; }
+  .content .talk-list .tk-sub { color: var(--muted); font-size: 0.92rem; display: flex; flex-wrap: wrap; gap: 0.3rem 0.6rem; align-items: baseline; }
+  @media (max-width: 560px) { .talk-list li { grid-template-columns: 1fr; gap: 0.15rem; } }
+  .content p.small-note { font-size: 0.9rem; }
+
   /* Contact */
   .contact-card { display: grid; gap: 1.25rem; padding: 1.75rem; background: var(--term-bg); color: var(--term-ink); border-color: var(--term-line); position: relative; overflow: hidden; }
   .contact-card::after { content: ""; position: absolute; width: 22rem; height: 22rem; right: -8rem; bottom: -12rem; background: radial-gradient(circle, rgba(52,211,153,.22), transparent 65%); pointer-events: none; }
@@ -452,6 +522,7 @@
       <nav id="site-nav" aria-label="Sections">
         <ul>
           <li><a href="#about">About</a></li>
+          <li><a href="#credentials">Credentials</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#research">Research</a></li>
           <li><a href="#training">Training</a></li>
@@ -476,6 +547,7 @@
   <section class="hero">
     <div class="wrap">
       <div class="hero-copy">
+        <img class="avatar" id="avatar" alt="" width="104" height="104" decoding="async" hidden>
         <span class="status-pill"><span class="dot" aria-hidden="true"></span>Cybersecurity · AI · IT operations</span>
         <h1>Syafiq Kassim<span class="post">Gtech.</span></h1>
         <p class="role-line" aria-live="off"><span class="pfx">&gt; </span><span id="role-text">Cybersecurity researcher</span><span class="caret" aria-hidden="true"></span></p>
@@ -484,6 +556,9 @@
           <a class="btn primary" href="#contact">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
             Get in touch</a>
+          <a class="btn" id="cv-btn" href="#" download hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+            Download CV</a>
           <a class="btn" href="#research">Try the QR phishing lab
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
@@ -540,6 +615,27 @@
     </div>
   </section>
 
+  <section class="block" id="credentials" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="idx">02 / CREDENTIALS</span><h2>Credentials</h2></div>
+      <div class="content">
+        <p class="quiet">Education, professional certifications and technical skills.</p>
+        <div class="sub" id="edu-wrap" hidden>
+          <span class="label">Education</span>
+          <ol class="timeline" id="edu-list"></ol>
+        </div>
+        <div class="sub" id="cert-wrap" hidden>
+          <span class="label">Certifications</span>
+          <div class="cert-grid" id="cert-list"></div>
+        </div>
+        <div class="sub" id="skills-wrap" hidden>
+          <span class="label">Skills</span>
+          <div class="skill-groups" id="skills-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="block" id="projects" hidden>
     <div class="wrap">
       <div class="sec-head"><span class="idx">02 / PROJECTS</span><h2>Projects</h2></div>
@@ -585,13 +681,18 @@
             <dt>Campus</dt><dd>Sintok, Kedah, Malaysia</dd>
           </dl>
         </div>
-        <div class="pubs reveal">
-          <span class="label">Selected publication</span>
-          <article class="pub card">
-            <h3>Color-Based Ripeness Classification of Oil Palm Fresh Fruit Bunches Using Convolution Neural Networks and Data Augmentation</h3>
-            <p class="authors">J. A. Bakar, M. A. M. Kehail, <strong>S. Kassim</strong>, R. Saravanan, Z. W. Cheng, et al.</p>
-            <p class="venue">IEEE 7th International Conference, 2024</p>
-          </article>
+        <div class="sub" id="ms-wrap" hidden>
+          <span class="label">PhD journey</span>
+          <ol class="timeline" id="ms-list"></ol>
+        </div>
+        <div class="pubs" id="pubs-wrap" hidden>
+          <span class="label" id="pubs-label">Publications</span>
+          <div class="p-tools" id="pub-tools" role="group" aria-label="Filter publications"></div>
+          <div class="pub-list" id="pub-list"></div>
+        </div>
+        <div class="sub" id="talks-wrap" hidden>
+          <span class="label">Talks and presentations</span>
+          <ul class="talk-list" id="talk-list"></ul>
         </div>
         <p class="reveal"><a class="arrow-link" href="https://scholar.google.com/citations?user=qszH-ScAAAAJ&amp;hl=en" target="_blank" rel="noopener">Full publication list on Google Scholar &rarr;</a></p>
       </div>
@@ -629,6 +730,7 @@
         </div>
         <ul class="post-list" id="post-list"></ul>
         <p class="empty" id="post-empty" hidden>No articles yet.</p>
+        <p class="quiet small-note"><a class="arrow-link" href="/feed.xml">Follow new articles via RSS &rarr;</a></p>
       </div>
     </div>
   </section>
@@ -695,6 +797,10 @@
             <a class="btn primary small" href="mailto:syafiqkassim@gmail.com">Send email</a>
             <button class="btn small" id="copy-btn" type="button">Copy email</button>
             <a class="btn small" href="https://scholar.google.com/citations?user=qszH-ScAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+            <a class="btn small" id="link-linkedin" href="#" target="_blank" rel="noopener me" hidden>LinkedIn</a>
+            <a class="btn small" id="link-orcid" href="#" target="_blank" rel="noopener me" hidden>ORCID</a>
+            <a class="btn small" id="link-github" href="#" target="_blank" rel="noopener me" hidden>GitHub</a>
+            <a class="btn small" id="cv-btn-2" href="#" download hidden>Download CV</a>
           </div>
         </div>
         <div class="facts reveal">
@@ -806,7 +912,7 @@
   try { articles = JSON.parse(document.getElementById('articles-data').textContent) || []; } catch (e) { articles = []; }
 
   const $ = id => document.getElementById(id);
-  const SITE = window.SITE = window.SITE || { training: [], csr: [], articles: [], projects: [] };
+  const SITE = window.SITE = window.SITE || { training: [], csr: [], articles: [], projects: [], education: [], certifications: [], skills: [], milestones: [], publications: [], talks: [], profile: {} };
   const announce = () => document.dispatchEvent(new CustomEvent('site:data'));
   const sortByDate = list => list.slice().sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   const fmtDate = iso => {
@@ -1088,6 +1194,181 @@
     .then(list => { if (Array.isArray(list)) renderCsr(list); })
     .catch(() => {});
 
+  // ---- Extra data files (all optional; each block stays hidden while its file is empty) ----
+  // profile.json (photo, CV, links), education, certifications, skills, milestones (PhD journey), publications, talks.
+  const val = v => (typeof v === 'string') ? v.trim() : (typeof v === 'number' ? String(v) : '');
+  const httpsUrl = v => /^https:\/\/\S+$/.test(val(v)) ? val(v) : '';
+  const siteFile = (v, dirs) => { const x = val(v); return (/^https:\/\/\S+$/.test(x) || dirs.some(d => x.startsWith(d) && /^\S+$/.test(x))) ? x : ''; };
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null && text !== '') e.textContent = text; return e; };
+  const extLink = (text, href, cls) => { const a = el('a', cls, text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
+  const MON3 = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  // "2025-03-14" -> "14 Mar 2025", "2025-03" -> "Mar 2025"; anything else is shown as typed.
+  const shortDate = v => {
+    const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(val(v));
+    if (!m) return val(v);
+    const mon = MON3[+m[2] - 1] || '';
+    return (m[3] ? +m[3] + ' ' : '') + mon + ' ' + m[1];
+  };
+  const loadJSON = (path, fn) => fetch(path, { cache: 'no-cache' })
+    .then(r => r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)))
+    .then(d => { fn(d); announce(); })
+    .catch(() => {});
+  const syncCredentials = () => { $('credentials').hidden = !(SITE.education.length || SITE.certifications.length || SITE.skills.length); };
+
+  loadJSON('data/profile.json', p => {
+    if (!p || typeof p !== 'object' || Array.isArray(p)) return;
+    const photo = siteFile(p.photo, ['/images/']);
+    if (photo) { const a = $('avatar'); a.src = photo; a.alt = val(p.photo_alt) || 'Photo of Syafiq Kassim'; a.hidden = false; }
+    const cv = siteFile(p.cv, ['/files/', '/images/']);
+    ['cv-btn', 'cv-btn-2'].forEach(id => { const b = $(id); if (cv) { b.href = cv; b.hidden = false; } });
+    let orcid = val(p.orcid);
+    if (/^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/.test(orcid)) orcid = 'https://orcid.org/' + orcid;
+    const links = { linkedin: httpsUrl(p.linkedin), orcid: httpsUrl(orcid), github: httpsUrl(p.github) };
+    Object.keys(links).forEach(k => { const a = $('link-' + k); if (links[k]) { a.href = links[k]; a.hidden = false; } });
+    SITE.profile = { photo, cv, ...links };
+  });
+
+  loadJSON('data/education.json', list => {
+    if (!Array.isArray(list)) return;
+    SITE.education = list.filter(e => e && val(e.qualification)).map(e => ({
+      qualification: val(e.qualification), institution: val(e.institution), period: val(e.period), note: val(e.note) }));
+    const box = $('edu-list'); box.textContent = '';
+    SITE.education.forEach((e, i) => {
+      const li = el('li', i === 0 && /present/i.test(e.period) ? 'current' : 'done');
+      if (e.period) li.appendChild(el('span', 'tl-when', e.period));
+      li.appendChild(el('span', 'tl-title', e.qualification));
+      if (e.institution) li.appendChild(el('p', 'tl-sub', e.institution));
+      if (e.note) li.appendChild(el('p', 'tl-note', e.note));
+      box.appendChild(li);
+    });
+    $('edu-wrap').hidden = !SITE.education.length; syncCredentials();
+  });
+
+  loadJSON('data/certifications.json', list => {
+    if (!Array.isArray(list)) return;
+    SITE.certifications = list.filter(c => c && val(c.name)).map(c => ({
+      name: val(c.name), issuer: val(c.issuer), date: val(c.date), expires: val(c.expires), url: httpsUrl(c.credential_url) }));
+    const box = $('cert-list'); box.textContent = '';
+    SITE.certifications.forEach(c => {
+      const a = el('article', 'card cert');
+      if (c.issuer) a.appendChild(el('span', 'issuer', c.issuer));
+      a.appendChild(el('h3', null, c.name));
+      const when = [c.date ? 'Issued ' + shortDate(c.date) : '', c.expires ? 'Valid until ' + shortDate(c.expires) : ''].filter(Boolean).join(' · ');
+      if (when) a.appendChild(el('p', 'when', when));
+      if (c.url) a.appendChild(extLink('Verify credential →', c.url, 'arrow-link'));
+      box.appendChild(a);
+    });
+    $('cert-wrap').hidden = !SITE.certifications.length; syncCredentials();
+  });
+
+  loadJSON('data/skills.json', list => {
+    if (!Array.isArray(list)) return;
+    SITE.skills = list.map(g => ({ group: val(g && g.group), items: Array.isArray(g && g.items) ? g.items.map(val).filter(Boolean) : [] }))
+      .filter(g => g.items.length);
+    const box = $('skills-list'); box.textContent = '';
+    SITE.skills.forEach(g => {
+      const d = el('div', 'skill-group');
+      d.appendChild(el('h3', null, g.group || 'Skills'));
+      const ul = el('ul', 'chips'); g.items.forEach(t => ul.appendChild(el('li', null, t))); d.appendChild(ul);
+      box.appendChild(d);
+    });
+    $('skills-wrap').hidden = !SITE.skills.length; syncCredentials();
+  });
+
+  const MS_STATUS = { done: 'Done', current: 'In progress', planned: 'Planned' };
+  loadJSON('data/milestones.json', list => {
+    if (!Array.isArray(list)) return;
+    SITE.milestones = list.filter(m => m && val(m.title)).map(m => ({
+      title: val(m.title), date: val(m.date), status: MS_STATUS[val(m.status)] ? val(m.status) : 'done', note: val(m.note) }));
+    const box = $('ms-list'); box.textContent = '';
+    SITE.milestones.forEach(m => {
+      const li = el('li', m.status);
+      const w = el('span', 'tl-when'); if (m.date) w.appendChild(el('span', null, shortDate(m.date)));
+      w.appendChild(el('span', 'st ' + m.status, MS_STATUS[m.status])); li.appendChild(w);
+      li.appendChild(el('span', 'tl-title', m.title));
+      if (m.note) li.appendChild(el('p', 'tl-note', m.note));
+      box.appendChild(li);
+    });
+    $('ms-wrap').hidden = !SITE.milestones.length;
+  });
+
+  // Publications: newest year first; the owner's name is shown in bold; BibTeX is copied only if provided.
+  const PUB_TYPES = ['Journal article', 'Conference paper', 'Book chapter', 'Poster', 'Thesis', 'Other'];
+  let pubFilter = 'All';
+  function boldName(p, authors) {
+    authors.split(/(S\. Kassim|Syafiq Kassim|Kassim, S\.)/).forEach(ch => {
+      if (/^(S\. Kassim|Syafiq Kassim|Kassim, S\.)$/.test(ch)) p.appendChild(el('strong', null, ch));
+      else if (ch) p.appendChild(document.createTextNode(ch));
+    });
+  }
+  function drawPubs() {
+    const box = $('pub-list'); box.textContent = '';
+    SITE.publications.filter(p => pubFilter === 'All' || p.type === pubFilter).forEach(p => {
+      const a = el('article', 'pub card');
+      const top = el('div', 'p-top');
+      if (p.type) top.appendChild(el('span', 'p-type', p.type));
+      if (p.year) top.appendChild(el('span', 'p-period', p.year));
+      if (top.childNodes.length) a.appendChild(top);
+      a.appendChild(el('h3', null, p.title));
+      if (p.authors) { const au = el('p', 'authors'); boldName(au, p.authors); a.appendChild(au); }
+      if (p.venue) a.appendChild(el('p', 'venue', p.venue));
+      const links = el('div', 'pub-links');
+      if (p.doi) links.appendChild(extLink('DOI', 'https://doi.org/' + p.doi, 'btn small'));
+      if (p.url) links.appendChild(extLink('Read', p.url, 'btn small'));
+      if (p.bibtex) {
+        const b = el('button', 'btn small', 'Copy BibTeX'); b.type = 'button';
+        b.addEventListener('click', () => {
+          const ok = () => { b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy BibTeX'; }, 1800); };
+          try { navigator.clipboard.writeText(p.bibtex).then(ok, () => { b.textContent = 'Copy failed'; }); } catch (e) { b.textContent = 'Copy failed'; }
+        });
+        links.appendChild(b);
+      }
+      if (links.childNodes.length) a.appendChild(links);
+      box.appendChild(a);
+    });
+  }
+  loadJSON('data/publications.json', list => {
+    if (!Array.isArray(list)) return;
+    SITE.publications = list.filter(p => p && val(p.title)).map(p => ({
+      title: val(p.title), authors: val(p.authors), venue: val(p.venue), year: val(p.year),
+      type: PUB_TYPES.includes(val(p.type)) ? val(p.type) : '',
+      doi: val(p.doi).replace(/^https?:\/\/(dx\.)?doi\.org\//i, ''), url: httpsUrl(p.url), bibtex: val(p.bibtex)
+    })).sort((a, b) => (b.year || '').localeCompare(a.year || ''));
+    const tools = $('pub-tools'); tools.textContent = '';
+    const types = PUB_TYPES.filter(t => SITE.publications.some(p => p.type === t));
+    if (types.length > 1) ['All'].concat(types).forEach(name => {
+      const n = name === 'All' ? SITE.publications.length : SITE.publications.filter(p => p.type === name).length;
+      const b = el('button', 't-filter', name); b.type = 'button'; b.setAttribute('aria-pressed', String(name === pubFilter));
+      b.appendChild(el('span', 'n', String(n)));
+      b.addEventListener('click', () => { pubFilter = name; tools.querySelectorAll('.t-filter').forEach(x => x.setAttribute('aria-pressed', String(x === b))); drawPubs(); });
+      tools.appendChild(b);
+    });
+    $('pubs-label').textContent = SITE.publications.length === 1 ? 'Selected publication' : 'Publications';
+    drawPubs();
+    $('pubs-wrap').hidden = !SITE.publications.length;
+  });
+
+  loadJSON('data/talks.json', list => {
+    if (!Array.isArray(list)) return;
+    SITE.talks = list.filter(t => t && val(t.title)).map(t => ({
+      title: val(t.title), event: val(t.event), date: val(t.date), location: val(t.location), type: val(t.type), url: httpsUrl(t.url) }))
+      .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+    const box = $('talk-list'); box.textContent = '';
+    SITE.talks.forEach(t => {
+      const li = el('li');
+      li.appendChild(el('span', 't-date', shortDate(t.date)));
+      const d = el('div');
+      const h = el('div', 'tk-title'); if (t.url) h.appendChild(extLink(t.title, t.url)); else h.textContent = t.title; d.appendChild(h);
+      const sub = el('div', 'tk-sub');
+      if (t.type) sub.appendChild(el('span', 't-tag', t.type));
+      const where = [t.event, t.location].filter(Boolean).join(', ');
+      if (where) sub.appendChild(el('span', null, where));
+      if (sub.childNodes.length) d.appendChild(sub);
+      li.appendChild(d); box.appendChild(li);
+    });
+    $('talks-wrap').hidden = !SITE.talks.length;
+  });
+
   // Articles live in data/articles.json (edited through the CMS at /admin). Fall back to the inline copy if it can't load.
   fetch('data/articles.json', { cache: 'no-cache' })
     .then(r => r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)))
@@ -1283,6 +1564,21 @@
     });
   }
   document.addEventListener('site:data', updateStats);
+
+  // ---- Section numbers + nav: skip sections that are hidden (no data yet) ----
+  function syncSections() {
+    let n = 0;
+    document.querySelectorAll('main section.block').forEach(sec => {
+      const a = nav.querySelector('a[href="#' + sec.id + '"]');
+      if (a) a.parentElement.hidden = sec.hidden;
+      if (sec.hidden) return;
+      n++;
+      const idx = sec.querySelector('.sec-head .idx'), h = sec.querySelector('.sec-head h2');
+      if (idx && h) idx.textContent = String(n).padStart(2, '0') + ' / ' + h.textContent.trim().toUpperCase();
+    });
+  }
+  document.addEventListener('site:data', syncSections);
+  syncSections();
 
   // Links like /#work: data-driven sections load late and push content down, so re-align to the target until the visitor scrolls.
   let userMoved = false;

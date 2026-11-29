@@ -219,3 +219,134 @@ collections:
         label: Image description (alt text)
         widget: string
         required: false
+
+  - name: settings
+    label: Profile & links
+    description: Profile photo, CV file and profile links. Each item only appears on the site once it is filled in.
+    files:
+      - name: profile
+        label: Profile & links
+        file: data/profile.json
+        fields:
+          - name: photo
+            label: Profile photo
+            widget: image
+            required: false
+            choose_url: false
+            media_folder: /images/profile
+            public_folder: /images/profile
+            hint: "Square head-and-shoulders photo, at least 400 × 400 px. Shown as a circle at the top of the site."
+          - name: photo_alt
+            label: Photo description (alt text)
+            widget: string
+            required: false
+            hint: "e.g. Syafiq Kassim smiling, wearing a dark blazer"
+          - name: cv
+            label: CV (PDF)
+            widget: file
+            required: false
+            choose_url: false
+            media_folder: /files
+            public_folder: /files
+            hint: "Upload a PDF. Adds 'Download CV' buttons in the hero and Contact. Remove your IC number, home address and phone number before uploading: this file is public."
+          - name: linkedin
+            label: LinkedIn URL
+            widget: string
+            required: false
+            hint: "e.g. https://www.linkedin.com/in/your-name"
+          - name: orcid
+            label: ORCID iD
+            widget: string
+            required: false
+            hint: "e.g. 0000-0002-1234-5678 or the full https://orcid.org/... link"
+          - name: github
+            label: GitHub URL
+            widget: string
+            required: false
+            hint: "e.g. https://github.com/syafiqkassim"
+
+  - name: education
+    label: Education
+    label_singular: Qualification
+    description: Shown under Credentials as a timeline, in the order listed here (put the newest first).
+    file: data/education.json
+    identifier_field: qualification
+    summary: "{{period}} · {{qualification}}"
+    fields:
+      - { name: qualification, label: Qualification, widget: string, hint: "e.g. Doctor of Philosophy (Information Technology)" }
+      - { name: institution, label: Institution, widget: string, required: false, hint: "e.g. School of Computing, Universiti Utara Malaysia" }
+      - { name: period, label: Period, widget: string, required: false, hint: "e.g. 2023 – present, or 2016 – 2019" }
+      - { name: note, label: Note, widget: text, required: false, hint: "Optional: thesis title, CGPA, honours or award." }
+
+  - name: certifications
+    label: Certifications
+    label_singular: Certification
+    description: Professional certifications shown under Credentials, in the order listed here. Only list certificates you have actually earned (not course attendance; that goes in Training).
+    file: data/certifications.json
+    identifier_field: name
+    summary: "{{issuer}} · {{name}}"
+    fields:
+      - { name: name, label: Certification name, widget: string, hint: "e.g. CompTIA Security+" }
+      - { name: issuer, label: Issuer, widget: string, required: false, hint: "e.g. CompTIA, Cisco, Fortinet" }
+      - { name: date, label: Issued, widget: string, required: false, hint: "YYYY-MM (e.g. 2025-03) or just a year" }
+      - { name: expires, label: Valid until, widget: string, required: false, hint: "YYYY-MM, or leave empty if it does not expire" }
+      - { name: credential_url, label: Verification link, widget: string, required: false, hint: "Optional https:// link, e.g. a Credly badge" }
+
+  - name: skills
+    label: Skills
+    label_singular: Skill group
+    description: Skill groups shown under Credentials, in the order listed here.
+    file: data/skills.json
+    identifier_field: group
+    summary: "{{group}}"
+    fields:
+      - { name: group, label: Group name, widget: string, hint: "e.g. Security operations, Programming, Machine learning" }
+      - name: items
+        label: Skills
+        widget: list
+        field: { name: item, label: Skill, widget: string }
+
+  - name: milestones
+    label: PhD journey
+    label_singular: Milestone
+    description: PhD milestones shown as a timeline in the Research section, in the order listed here (oldest first).
+    file: data/milestones.json
+    identifier_field: title
+    summary: "{{date}} · {{title}} ({{status}})"
+    fields:
+      - { name: title, label: Milestone, widget: string, hint: "e.g. Proposal defence" }
+      - { name: date, label: Date, widget: string, required: false, hint: "YYYY-MM (e.g. 2025-03), or leave empty for planned steps" }
+      - { name: status, label: Status, widget: select, options: [done, current, planned], default: done }
+      - { name: note, label: Note, widget: text, required: false, hint: "Optional one sentence." }
+
+  - name: publications
+    label: Publications
+    label_singular: Publication
+    description: Publications shown in the Research section, newest year first. Copy details exactly from the published paper.
+    file: data/publications.json
+    identifier_field: title
+    summary: "{{year}} · {{title}}"
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: authors, label: Authors, widget: string, required: false, hint: "As printed, e.g. J. A. Bakar, S. Kassim, R. Saravanan. Your name is shown in bold automatically." }
+      - { name: venue, label: Journal / conference, widget: string, required: false }
+      - { name: year, label: Year, widget: string, required: false }
+      - { name: type, label: Type, widget: select, options: [Journal article, Conference paper, Book chapter, Poster, Thesis, Other], required: false }
+      - { name: doi, label: DOI, widget: string, required: false, hint: "e.g. 10.1109/XXXX.2024.1234567 (adds a DOI button)" }
+      - { name: url, label: Link, widget: string, required: false, hint: "Optional https:// link to the paper" }
+      - { name: bibtex, label: BibTeX, widget: text, required: false, hint: "Optional. Paste from Google Scholar (Cite → BibTeX) to add a 'Copy BibTeX' button." }
+
+  - name: talks
+    label: Talks
+    label_singular: Talk
+    description: Talks, presentations and workshops you gave, shown in the Research section, newest first.
+    file: data/talks.json
+    identifier_field: title
+    summary: "{{date}} · {{title}}"
+    fields:
+      - { name: title, label: Title of talk, widget: string }
+      - { name: event, label: Event, widget: string, required: false, hint: "e.g. name of the conference or programme" }
+      - { name: date, label: Date, widget: datetime, type: date, required: false }
+      - { name: location, label: Location, widget: string, required: false, hint: "e.g. Sintok, Kedah or Online" }
+      - { name: type, label: Type, widget: select, options: [Talk, Conference presentation, Workshop, Panel, Poster, Awareness session], required: false }
+      - { name: url, label: Link, widget: string, required: false, hint: "Optional https:// link to slides, video or event page" }

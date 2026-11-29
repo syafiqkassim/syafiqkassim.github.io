@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Syafiq Kassim: articles</title>
+    <link>https://syafiqkassim.github.io/</link>
+    <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
+    <language>en-gb</language>
+    <lastBuildDate>Fri, 27 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>QR Codes in Work Email: How Quishing Gets Past the Filters</title>
+      <link>https://syafiqkassim.github.io/#a-qr-codes-in-work-email</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-qr-codes-in-work-email</guid>
+      <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Cybersecurity</category>
+      <category>Email Security</category>
+      <description>In 2026, attackers hid QR codes in salary letters and fake invitations to get past email security. Two recent cases, what the numbers show, and what organizations can do.</description>
+    </item>
+    <item>
+      <title>Why QR Codes Have Become a Phishing Tool</title>
+      <link>https://syafiqkassim.github.io/#a-why-qr-codes-became-a-phishing-tool</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-why-qr-codes-became-a-phishing-tool</guid>
+      <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Cybersecurity</category>
+      <category>Malaysia</category>
+      <description>QR code scams in Malaysia rose from 223 cases in 2023 to 5,907 in 2025. How QR phishing works, why people fall for it, and how to protect yourself.</description>
+    </item>
+  </channel>
+</rss>
