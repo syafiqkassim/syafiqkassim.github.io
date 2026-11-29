@@ -403,6 +403,8 @@
   .refs ol { margin: 0; padding-left: 1.75rem; display: grid; gap: 0.625rem; font-size: 0.9375rem; color: var(--muted); }
   .refs li { overflow-wrap: anywhere; }
   .owner-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .share-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.6rem; padding-block: 1rem; border-block: 1px solid var(--line); }
+  .share-bar .label { margin-right: 0.25rem; }
 
   /* Buttons */
   .btn {
@@ -830,6 +832,13 @@
         <span class="status" id="r-status"></span>
       </div>
       <div class="article-body" id="r-body"></div>
+      <div class="share-bar" id="r-share" aria-label="Share this article">
+        <span class="label">Share</span>
+        <button class="btn small" id="r-copy" type="button">Copy link</button>
+        <a class="btn small" id="r-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn small" id="r-li" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <button class="btn small" id="r-native" type="button" hidden>More…</button>
+      </div>
       <div class="refs" id="r-refs-wrap">
         <span class="label">References</span>
         <ol id="r-refs"></ol>
@@ -1010,7 +1019,24 @@
     resetDelete();
     $('r-status').textContent = '';
     document.title = a.title + ' · Syafiq Kassim';
+    // Share links point at the static page /a/<slug>/ (built by .github/scripts/build_share.py),
+    // which carries this article's link-preview tags and forwards readers to #a-<slug>.
+    const shareUrl = 'https://syafiqkassim.github.io/a/' + encodeURIComponent(a.slug) + '/';
+    $('r-wa').href = 'https://wa.me/?text=' + encodeURIComponent(a.title + ' ' + shareUrl);
+    $('r-li').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(shareUrl);
+    $('r-copy').textContent = 'Copy link';
+    $('r-share').dataset.url = shareUrl;
+    $('r-native').hidden = !navigator.share;
   }
+  $('r-copy').addEventListener('click', () => {
+    const btn = $('r-copy'), url = $('r-share').dataset.url;
+    const ok = () => { btn.textContent = 'Link copied'; setTimeout(() => { btn.textContent = 'Copy link'; }, 1800); };
+    const fail = () => { window.prompt('Copy this link:', url); };
+    try { navigator.clipboard.writeText(url).then(ok, fail); } catch (e) { fail(); }
+  });
+  $('r-native').addEventListener('click', () => {
+    if (current) navigator.share({ title: current.title, url: $('r-share').dataset.url }).catch(() => {});
+  });
 
   function route() {
     const h = location.hash;

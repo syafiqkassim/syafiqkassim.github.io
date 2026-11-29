@@ -1,27 +1,35 @@
-# Rebuilds feed.xml (RSS) whenever articles change, including edits made in the CMS.
-name: Update RSS feed
+# Rebuilds feed.xml (RSS) and the per-article share pages (a/<slug>/) whenever articles change,
+# including edits made in the CMS, then commits the result.
+name: Update RSS feed and share pages
 on:
   push:
     branches: [main]
-    paths: [data/articles.json, .github/scripts/build_feed.py]
+    paths: [data/articles.json, images/articles/**, .github/scripts/**, .github/fonts/**]
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: feed
   cancel-in-progress: false
 jobs:
-  feed:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
       - run: python3 .github/scripts/build_feed.py
-      - name: Commit feed.xml if it changed
+      - run: python3 .github/scripts/build_share.py
+      - name: Commit generated files if they changed
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet -- feed.xml; then echo "No change"; exit 0; fi
+          git add -A feed.xml a
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed.xml
-          git commit -m "Update RSS feed"
+          git commit -m "Update RSS feed and article share pages"
           git pull --rebase origin main
           git push
+          # Pushes made with the workflow token may not start a Pages build on their own.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
