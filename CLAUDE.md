@@ -56,6 +56,7 @@ Rules:
 - Keep the JSON valid (check with `python3 -c "import json;json.load(open('data/articles.json'))"`).
 - `slug` must be unique; it becomes the URL `#a-<slug>`.
 - Every factual claim or statistic needs a real, verifiable reference. Never invent sources, figures or DOIs; ask the owner if a source is missing.
+- Write in your own words. Facts and numbers stay exact, but text copied verbatim from sources must be at most 10% of the body (count runs of 8 or more consecutive words that match a source). Use direct quotes rarely, keep them short, put them in quotation marks and cite them. Before publishing, compare the body against each source and rewrite any close phrasing. The owner does not want to be accused of plagiarism.
 - Writing style: clear, for a general audience, British/Malaysian English spelling.
 
 ## Design
