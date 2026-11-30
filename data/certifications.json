@@ -3,7 +3,8 @@
     "name": "EXIN EPI Data Centre Foundation (DCFC)",
     "issuer": "EXIN",
     "date": "2025-09",
-    "expires": "2028-09"
+    "expires": "2028-09",
+    "credential_url": "https://mylogin.exin.nl/polarserver.asp?ToolName=CertificateCheckTool&LastName=bin+Mat+Kassim&CertificateNumber=6649508.20900182&ModuleID=630694"
   },
   {
     "name": "Cisco Certified Entry Networking Technician (CCENT)",
