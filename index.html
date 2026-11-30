@@ -1577,8 +1577,8 @@
     const tick = () => {
       if (del) { ci--; if (ci <= 0) { ci = 0; del = false; ri = (ri + 1) % roles.length; } } else ci++;
       roleEl.textContent = roles[ri].slice(0, ci);
-      if (!del && ci >= roles[ri].length) { del = true; return setTimeout(tick, 2200); }
-      setTimeout(tick, del ? 28 : 55);
+      if (!del && ci >= roles[ri].length) { del = true; return setTimeout(tick, 1500); }
+      setTimeout(tick, del ? 20 : 40);
     };
     setTimeout(tick, 1000);
   }
