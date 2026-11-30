@@ -6,7 +6,17 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Can a QR Code Be Judged by Its Shape? A Plain Look at QRïS</title>
+      <link>https://syafiqkassim.github.io/#a-qris-judging-qr-codes-by-structure</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-qris-judging-qr-codes-by-structure</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Cybersecurity</category>
+      <category>Explainable AI</category>
+      <description>A plain-language review of QRïS, a 2025 preprint that tries to spot phishing QR codes from their structure alone, with 83.18% accuracy and clear limits.</description>
+    </item>
     <item>
       <title>Scan and Pay Safely: A Practical Guide to DuitNow QR</title>
       <link>https://syafiqkassim.github.io/#a-scan-and-pay-safely-duitnow-qr</link>
