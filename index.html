@@ -1091,9 +1091,9 @@
   }
   // Each programme is tagged by keywords in its title so visitors can filter by area.
   const T_TAGS = [
-    ['Security', /cyber|security|secure|siber|keselamatan|penetration|threat|hacking|fortiweb|sangfor|nacsa|deep web|biometric|mdr|email protection/i],
+    ['Security', /cyber|security|secure|siber|keselamatan|penetration|threat|hacking|fortiweb|sangfor|nacsa|deep web|biometric|mdr|email protection|scam/i],
     ['AI', /\bAI\b|artificial|kecerdasan|chatgpt|machine learning/i],
-    ['Infrastructure', /data cent|\bups\b|network|fluke|active directory|internet of things|\biot\b|biometric/i],
+    ['Infrastructure', /data cent|\bups\b|network|fluke|active directory|internet of things|\biot\b|biometric|cisco/i],
     ['Data', /vertica|talend|\bdata\b(?! cent)/i]
   ];
   let tFilter = 'All', tQuery = '';
@@ -1292,7 +1292,7 @@
       const a = el('article', 'card cert');
       if (c.issuer) a.appendChild(el('span', 'issuer', c.issuer));
       a.appendChild(el('h3', null, c.name));
-      const when = [c.date ? 'Issued ' + shortDate(c.date) : '', c.expires ? 'Valid until ' + shortDate(c.expires) : ''].filter(Boolean).join(' · ');
+      const when = [c.date ? 'Issued ' + shortDate(c.date) : '', c.expires ? (c.expires < new Date().toISOString().slice(0, 7) ? 'Expired ' : 'Valid until ') + shortDate(c.expires) : ''].filter(Boolean).join(' · ');
       if (when) a.appendChild(el('p', 'when', when));
       if (c.url) a.appendChild(extLink('Verify credential →', c.url, 'arrow-link'));
       box.appendChild(a);

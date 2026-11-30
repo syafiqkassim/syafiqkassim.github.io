@@ -4,5 +4,11 @@
     "issuer": "EXIN",
     "date": "2025-09",
     "expires": "2028-09"
+  },
+  {
+    "name": "Cisco Certified Entry Networking Technician (CCENT)",
+    "issuer": "Cisco",
+    "date": "2011-12",
+    "expires": "2014-12"
   }
 ]
