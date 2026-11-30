@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "qualification": "Doctor of Philosophy (Information Technology)",
+    "institution": "School of Computing, Universiti Utara Malaysia",
+    "period": "Present",
+    "note": "Research on QR code phishing (quishing) and explainable AI."
+  },
+  {
+    "qualification": "Master of Science (Information Technology)",
+    "institution": "Universiti Utara Malaysia",
+    "period": "2023"
+  },
+  {
+    "qualification": "Bachelor of Science (Information Technology)",
+    "institution": "Universiti Utara Malaysia",
+    "period": "2017"
+  },
+  {
+    "qualification": "Diploma in Information Technology (Networking)",
+    "institution": "Politeknik Tuanku Syed Sirajuddin, Perlis",
+    "period": "2013"
+  }
+]
