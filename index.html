@@ -1829,7 +1829,7 @@
 </script>
 
 <script id="favicon-script">
-/* Animated favicon: a tiny terminal window where "SK" is typed, the cursor blinks, then it is erased and typed again. */
+/* Animated favicon: a tiny terminal window where "> SK" is typed, the cursor blinks, then it is erased and typed again. */
 (function () {
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const N = 64, c = document.createElement('canvas');
@@ -1840,7 +1840,7 @@
   const link = document.createElement('link');
   link.rel = 'icon'; link.type = 'image/png';
   document.head.appendChild(link);
-  const FONT = '700 27px "JetBrains Mono", ui-monospace, Menlo, monospace';
+  const FONT = '700 23px "JetBrains Mono", ui-monospace, Menlo, monospace';
   function rr(px, py, w, h, r) { x.beginPath(); x.moveTo(px + r, py); x.arcTo(px + w, py, px + w, py + h, r); x.arcTo(px + w, py + h, px, py + h, r); x.arcTo(px, py + h, px, py, r); x.arcTo(px, py, px + w, py, r); x.closePath(); }
   function draw(text, cursor) {
     x.clearRect(0, 0, N, N);
@@ -1849,11 +1849,13 @@
     [['#F87171', 13], ['#FBBF24', 22], ['#34D399', 31]].forEach(([col, cx]) => { x.beginPath(); x.arc(cx, 13, 3.2, 0, 7); x.fillStyle = col; x.fill(); });
     x.fillStyle = 'rgba(52,211,153,.25)'; x.fillRect(4, 21, N - 8, 1.5);
     x.font = FONT; x.textBaseline = 'alphabetic';
-    const cw = x.measureText('S').width, curW = 5, gap = 2;
-    const start = Math.round((N - (cw * 2 + gap + curW)) / 2), base = 51;
-    if (text.length > 0) { x.fillStyle = '#E6EEF2'; x.fillText('S', start, base); }
-    if (text.length > 1) { x.fillStyle = '#34D399'; x.fillText('K', start + cw, base); }
-    if (cursor) { x.fillStyle = '#34D399'; x.fillRect(start + cw * text.length + (text.length ? gap : 0), base - 21, curW, 24); }
+    const cw = x.measureText('S').width, curW = 4, gap = 2;
+    const start = Math.round((N - (cw * 3 + gap + curW)) / 2), base = 49;
+    x.fillStyle = 'rgba(52,211,153,.6)'; x.fillText('>', start, base);
+    const t = start + cw;
+    if (text.length > 0) { x.fillStyle = '#E6EEF2'; x.fillText('S', t, base); }
+    if (text.length > 1) { x.fillStyle = '#34D399'; x.fillText('K', t + cw, base); }
+    if (cursor) { x.fillStyle = '#34D399'; x.fillRect(t + cw * text.length + gap, base - 18, curW, 21); }
     link.href = c.toDataURL('image/png');
   }
   // [text, cursor on?, duration ms]
