@@ -1,6 +1,8 @@
 [
   {
-    "name": "Data Center Foundation Certificate (DCFC)",
-    "date": "2025-08"
+    "name": "EXIN EPI Data Centre Foundation (DCFC)",
+    "issuer": "EXIN",
+    "date": "2025-09",
+    "expires": "2028-09"
   }
 ]
