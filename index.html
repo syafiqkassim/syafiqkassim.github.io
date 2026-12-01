@@ -405,8 +405,6 @@
   .owner-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; }
   .share-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.6rem; padding-block: 1rem; border-block: 1px solid var(--line); }
   .share-bar .label { margin-right: 0.25rem; }
-  .lang-switch { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
-  .lang-switch .btn[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
 
   /* Buttons */
   .btn {
@@ -835,12 +833,8 @@
 <section id="reader" hidden aria-live="polite">
   <div class="wrap">
     <article class="reader-inner">
-      <a class="back" id="r-back" href="#writing">&larr; All articles</a>
+      <a class="back" href="#writing">&larr; All articles</a>
       <div class="meta" id="r-meta"></div>
-      <div class="lang-switch" id="r-lang" role="group" aria-label="Article language" hidden>
-        <button class="btn small" type="button" data-lang="en" lang="en">English</button>
-        <button class="btn small" type="button" data-lang="bm" lang="ms">Bahasa Melayu</button>
-      </div>
       <h1 id="r-title"></h1>
       <p class="reader-summary" id="r-summary"></p>
       <figure class="reader-cover" id="r-cover" hidden>
@@ -854,14 +848,14 @@
       </div>
       <div class="article-body" id="r-body"></div>
       <div class="share-bar" id="r-share" aria-label="Share this article">
-        <span class="label" id="r-share-label">Share</span>
+        <span class="label">Share</span>
         <button class="btn small" id="r-copy" type="button">Copy link</button>
         <a class="btn small" id="r-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
         <a class="btn small" id="r-li" href="#" target="_blank" rel="noopener">LinkedIn</a>
         <button class="btn small" id="r-native" type="button" hidden>More…</button>
       </div>
       <div class="refs" id="r-refs-wrap">
-        <span class="label" id="r-refs-label">References</span>
+        <span class="label">References</span>
         <ol id="r-refs"></ol>
       </div>
     </article>
@@ -958,17 +952,11 @@
     return /^(\/images\/|https:\/\/)\S+$/.test(src) ? src : '';
   };
 
-  // Optional Malay version of an article: title_bm, summary_bm, body_bm (refs are shared).
-  const hasBM = a => !!(a && typeof a.body_bm === 'string' && a.body_bm.trim());
-  function metaInto(el, a, lang) {
+  function metaInto(el, a) {
     el.textContent = '';
-    const bm = lang === 'bm';
-    const d = new Date(a.date + 'T00:00:00');
-    const date = bm && !isNaN(d) ? d.toLocaleDateString('ms-MY', { day: 'numeric', month: 'long', year: 'numeric' }) : fmtDate(a.date);
-    const parts = [date, bm ? readMins(a.body_bm) + ' min bacaan' : readMins(a.body) + ' min read'];
+    const parts = [fmtDate(a.date), readMins(a.body) + ' min read'];
     parts.forEach(t => { const s = document.createElement('span'); s.textContent = t; el.appendChild(s); });
     (a.tags || []).forEach(t => { const s = document.createElement('span'); s.className = 'tag'; s.textContent = '#' + t; el.appendChild(s); });
-    if (!lang && hasBM(a)) { const s = document.createElement('span'); s.className = 'tag'; s.lang = 'ms'; s.textContent = 'EN · BM'; s.title = 'Also available in Bahasa Melayu'; el.appendChild(s); }
   }
 
   // Inline text with [n] citations
@@ -1026,30 +1014,12 @@
 
   let current = null;
   let canEdit = false, artifactApi = null, editingSlug = null;
-  const UI = {
-    en: { back: '\u2190 All articles', share: 'Share', copy: 'Copy link', copied: 'Link copied', more: 'More\u2026', refs: 'References' },
-    bm: { back: '\u2190 Semua artikel', share: 'Kongsi', copy: 'Salin pautan', copied: 'Pautan disalin', more: 'Lagi\u2026', refs: 'Rujukan' }
-  };
-  let lang = 'en';
-  function showReader(a, wanted) {
+  function showReader(a) {
     current = a;
-    let pref = null;
-    try { pref = localStorage.getItem('articleLang'); } catch (e) {}
-    lang = hasBM(a) && (wanted || pref) === 'bm' ? 'bm' : 'en';
-    const bm = lang === 'bm', t = UI[lang];
-    const title = bm ? (a.title_bm || a.title) : a.title;
-    const summary = bm ? (a.summary_bm || '') : (a.summary || '');
-    $('r-lang').hidden = !hasBM(a);
-    $('r-lang').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
-    $('reader').querySelector('.reader-inner').lang = bm ? 'ms' : 'en';
-    $('r-back').textContent = t.back;
-    $('r-share-label').textContent = t.share;
-    $('r-native').textContent = t.more;
-    $('r-refs-label').textContent = t.refs;
-    metaInto($('r-meta'), a, lang);
-    $('r-title').textContent = title;
-    $('r-summary').textContent = summary;
-    $('r-summary').hidden = !summary;
+    metaInto($('r-meta'), a);
+    $('r-title').textContent = a.title;
+    $('r-summary').textContent = a.summary || '';
+    $('r-summary').hidden = !a.summary;
     const src = imageSrc(a);
     $('r-cover').hidden = !src;
     $('r-cover-img').classList.toggle('whole', a.image_whole === true);
@@ -1057,48 +1027,39 @@
     else { $('r-cover-img').removeAttribute('src'); }
     $('r-cover-cap').textContent = a.image_caption || '';
     $('r-cover-cap').hidden = !a.image_caption;
-    renderBody($('r-body'), bm ? a.body_bm : a.body);
+    renderBody($('r-body'), a.body);
     const refs = $('r-refs'); refs.textContent = '';
     (a.refs || []).forEach(r => { const li = document.createElement('li'); linkify(li, r); refs.appendChild(li); });
     $('r-refs-wrap').hidden = !(a.refs || []).length;
     resetDelete();
     $('r-status').textContent = '';
-    document.title = title + ' · Syafiq Kassim';
+    document.title = a.title + ' · Syafiq Kassim';
     // Share links point at the static page /a/<slug>/ (built by .github/scripts/build_share.py),
     // which carries this article's link-preview tags and forwards readers to #a-<slug>.
-    // The Malay version has its own share page at /a/<slug>/bm/.
-    const shareUrl = 'https://syafiqkassim.github.io/a/' + encodeURIComponent(a.slug) + '/' + (bm ? 'bm/' : '');
-    $('r-wa').href = 'https://wa.me/?text=' + encodeURIComponent(title + ' ' + shareUrl);
+    const shareUrl = 'https://syafiqkassim.github.io/a/' + encodeURIComponent(a.slug) + '/';
+    $('r-wa').href = 'https://wa.me/?text=' + encodeURIComponent(a.title + ' ' + shareUrl);
     $('r-li').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(shareUrl);
-    $('r-copy').textContent = t.copy;
+    $('r-copy').textContent = 'Copy link';
     $('r-share').dataset.url = shareUrl;
     $('r-native').hidden = !navigator.share;
   }
   $('r-copy').addEventListener('click', () => {
     const btn = $('r-copy'), url = $('r-share').dataset.url;
-    const ok = () => { btn.textContent = UI[lang].copied; setTimeout(() => { btn.textContent = UI[lang].copy; }, 1800); };
+    const ok = () => { btn.textContent = 'Link copied'; setTimeout(() => { btn.textContent = 'Copy link'; }, 1800); };
     const fail = () => { window.prompt('Copy this link:', url); };
     try { navigator.clipboard.writeText(url).then(ok, fail); } catch (e) { fail(); }
   });
   $('r-native').addEventListener('click', () => {
-    if (current) navigator.share({ title: $('r-title').textContent, url: $('r-share').dataset.url }).catch(() => {});
-  });
-  $('r-lang').addEventListener('click', e => {
-    const b = e.target.closest('button[data-lang]');
-    if (!b || !current) return;
-    try { localStorage.setItem('articleLang', b.dataset.lang); } catch (err) {}
-    history.replaceState(null, '', '#a-' + current.slug + (b.dataset.lang === 'bm' ? '/bm' : ''));
-    showReader(current, b.dataset.lang);
+    if (current) navigator.share({ title: current.title, url: $('r-share').dataset.url }).catch(() => {});
   });
 
   function route() {
     const h = location.hash;
     const main = $('top'), reader = $('reader'), editor = $('editor');
     if (h.startsWith('#a-')) {
-      const m = h.slice(3).match(/^([^/]+)(?:\/(bm|en))?$/);
-      const a = m && articles.find(x => x.slug === m[1]);
+      const a = articles.find(x => x.slug === h.slice(3));
       if (a) {
-        showReader(a, m[2]);
+        showReader(a);
         main.hidden = true; editor.hidden = true; reader.hidden = false;
         window.scrollTo(0, 0); return;
       }
