@@ -6,7 +6,17 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>QR Phishing Is Falling, but It Has Not Gone Away: Lessons from Microsoft's Q3 2026 Report</title>
+      <link>https://syafiqkassim.github.io/#a-quishing-falls-but-keeps-changing-form</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-quishing-falls-but-keeps-changing-form</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Cybersecurity</category>
+      <category>Email Security</category>
+      <description>Microsoft says QR phishing attacks fell sharply in the third quarter of 2026. A closer read shows attackers shifting from PDFs to Word files and the email body, and one campaign shows why that still matters.</description>
+    </item>
     <item>
       <title>Can a QR Code Be Judged by Its Shape? A Plain Look at QRïS</title>
       <link>https://syafiqkassim.github.io/#a-qris-judging-qr-codes-by-structure</link>
