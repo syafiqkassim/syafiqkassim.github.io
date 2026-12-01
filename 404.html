@@ -6,9 +6,9 @@
 <title>Page not found · Syafiq Kassim</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script>
-  // /a/<slug>/ share links for a brand-new article work even before its share page is built.
-  var m = location.pathname.match(/^\/a\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/);
-  if (m) location.replace('/#a-' + m[1]);
+  // /a/<slug>/ and /a/<slug>/bm/ share links for a brand-new article work even before its share page is built.
+  var m = location.pathname.match(/^\/a\/([a-z0-9]+(?:-[a-z0-9]+)*)(\/bm)?\/?$/);
+  if (m) location.replace('/#a-' + m[1] + (m[2] ? '/bm' : ''));
 </script>
 <style>
   :root { --bg: #F5F7F8; --ink: #0D1519; --muted: #55636B; --accent: #047857; }

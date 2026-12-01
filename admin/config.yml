@@ -32,7 +32,8 @@ collections:
     label: Articles
     label_singular: Article
     description: >-
-      Articles shown in the Writing section. Content is in English.
+      Articles shown in the Writing section. Content is in English, with an optional Malay (BM) version:
+      fill in the three "(BM)" fields and readers get an English / Bahasa Melayu button on the article.
       Body format: blank line between paragraphs; "## " starts a heading;
       lines starting with "- " make a bullet list; cite sources as [1], [2] matching the References order.
     file: data/articles.json
@@ -96,6 +97,21 @@ collections:
         required: false
         hint: "One source per item, in citation order ([1] = first). Only https:// links become clickable. Every fact or statistic needs a real source."
         field: { name: ref, label: Reference, widget: text }
+      - name: title_bm
+        label: Title (BM)
+        widget: string
+        required: false
+        hint: "Optional. Malay title. Leave the three (BM) fields empty if there is no Malay version."
+      - name: summary_bm
+        label: Summary (BM)
+        widget: text
+        required: false
+        hint: "Optional. Malay summary, used in the BM link preview."
+      - name: body_bm
+        label: Article (BM)
+        widget: text
+        required: false
+        hint: 'Optional. Malay version of the article, same format as the English one. Keep the same facts, numbers and [1], [2] citations (the References list is shared). The English / Bahasa Melayu button only appears when this is filled in.'
 
   - name: training
     label: Training

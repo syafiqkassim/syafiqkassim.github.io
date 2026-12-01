@@ -3,7 +3,7 @@
 Personal academic website of Syafiq Kassim, Gtech. (PhD candidate, School of Computing, UUM; Assistant IT Officer (employer not named on the site); research on QR code phishing / cybersecurity / explainable AI).
 
 - Live: https://syafiqkassim.github.io (GitHub Pages, served from `main`, no build step)
-- The owner usually edits through Claude Code on the web. **Reply to him in Malay**; the website content itself is in **English only**. The owner decided (Nov 2026) not to make the site bilingual: don't add a BM version or language switcher. Official Malay programme names (e.g. in Training) stay as they are.
+- The owner usually edits through Claude Code on the web. **Reply to him in Malay**; the website content itself is in **English only**. The owner decided (Nov 2026) not to make the site bilingual: don't add a BM version or language switcher for the site. **Exception (Dec 2026): articles only** may have an optional Malay version (`title_bm`, `summary_bm`, `body_bm`), because they are written for Malaysian readers; everything else stays English. Official Malay programme names (e.g. in Training) stay as they are.
 
 ## Structure
 
@@ -40,9 +40,14 @@ The owner can also edit articles himself through **Sveltia CMS** at https://syaf
   "image_caption": "Photo: source or credit",
   "summary": "One or two sentences shown in the article list.",
   "body": "Paragraph text...\n\n## Heading\n\n- list item\n- list item\n\nCite sources as [1], [2].",
-  "refs": ["Author. (Year). Title. Publisher. https://..."]
+  "refs": ["Author. (Year). Title. Publisher. https://..."],
+  "title_bm": "Optional Malay title",
+  "summary_bm": "Optional Malay summary",
+  "body_bm": "Optional Malay body, same format and same [n] citations as body"
 }
 ```
+
+Malay version (optional, added Dec 2026): when `body_bm` is non-empty, the reader shows an "English / Bahasa Melayu" button. The choice is remembered in `localStorage` (`articleLang`) and reflected in the hash (`#a-<slug>/bm`); reader labels (back link, Share, Copy link, References, date, "min bacaan") switch too, and the list shows an `EN · BM` tag. `refs` are shared by both versions, so `body_bm` must keep the same facts, numbers and citation numbers as `body`. `build_share.py` also writes `a/<slug>/bm/index.html` (Malay Open Graph tags, same `og.jpg`, redirect to `/#a-<slug>/bm`), and the Share bar in BM mode gives that URL. The RSS feed stays English. The 10% verbatim-copy rule applies to the Malay text too.
 
 `image`, `image_alt` and `image_caption` are optional. Images are stored in `images/articles/` (the CMS uploads there and converts to WebP, max 1600px). The site only shows `image` values starting with `/images/` or `https://`, always cropped to 16:9 (`.cover`): a 13rem thumbnail beside the title in the list (above it under 560px) and full width at the top of the article. Recommended upload: 1600 × 900 px landscape. `image_whole: true` adds class `whole` (object-fit: contain on a plain background) for square images, diagrams and charts.
 
