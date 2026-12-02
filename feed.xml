@@ -6,7 +6,17 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Why Do People Scan? What Two Field Studies Reveal About QR Phishing</title>
+      <link>https://syafiqkassim.github.io/#a-why-people-scan-qr-codes-two-field-studies</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-why-people-scan-qr-codes-two-field-studies</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Human factors</category>
+      <category>Research review</category>
+      <description>Two field studies, one in the United States and one in Germany, show that convenience, curiosity and a professional look push people to scan QR codes. Here is what they found, and where their limits lie.</description>
+    </item>
     <item>
       <title>QR Phishing Is Falling, but It Has Not Gone Away: Lessons from Microsoft's Q3 2026 Report</title>
       <link>https://syafiqkassim.github.io/#a-quishing-falls-but-keeps-changing-form</link>
