@@ -16,6 +16,22 @@
     "period": "2022 – present"
   },
   {
+    "title": "Log Switch Down: a web-based incident log for network switch outages",
+    "type": "Work",
+    "period": "2026 – present",
+    "role": "Designed, built and maintain independently",
+    "challenge": "Staff at the university's IT operations centre needed a single place to follow each network switch outage, from the moment it is reported until the switch is back up, instead of keeping separate manual records.",
+    "actions": "Built a web-based system with Google Apps Script, using Google Sheets as its database. Each incident records when it was reported, when the switch went down and when it came back up, so operations staff can follow the progress of every open report.",
+    "result": "Switch outage reports are now kept in one central record that all operations staff can view and update, replacing separate manual records.",
+    "tools": [
+      "Google Apps Script",
+      "Google Sheets",
+      "Web application",
+      "Incident tracking",
+      "Network operations"
+    ]
+  },
+  {
     "title": "Endpoint and network security monitoring",
     "type": "Work",
     "period": "2024 – present",
