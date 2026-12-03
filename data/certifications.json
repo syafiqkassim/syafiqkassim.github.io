@@ -7,6 +7,12 @@
     "credential_url": "https://mylogin.exin.nl/polarserver.asp?ToolName=CertificateCheckTool&LastName=bin+Mat+Kassim&CertificateNumber=6649508.20900182&ModuleID=630694"
   },
   {
+    "name": "Graduate Technologist (Gtech.), Information & Computing Technology",
+    "issuer": "Malaysia Board of Technologists (MBOT)",
+    "date": "2020-08",
+    "credential_id": "GT20080211"
+  },
+  {
     "name": "Cisco Certified Entry Networking Technician (CCENT)",
     "issuer": "Cisco",
     "date": "2011-12",

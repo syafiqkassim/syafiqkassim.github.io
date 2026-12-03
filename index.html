@@ -1288,7 +1288,7 @@
   loadJSON('data/certifications.json', list => {
     if (!Array.isArray(list)) return;
     SITE.certifications = list.filter(c => c && val(c.name)).map(c => ({
-      name: val(c.name), issuer: val(c.issuer), date: val(c.date), expires: val(c.expires), url: httpsUrl(c.credential_url) }));
+      name: val(c.name), issuer: val(c.issuer), date: val(c.date), expires: val(c.expires), id: val(c.credential_id), url: httpsUrl(c.credential_url) }));
     const box = $('cert-list'); box.textContent = '';
     SITE.certifications.forEach(c => {
       const a = el('article', 'card cert');
@@ -1296,6 +1296,7 @@
       a.appendChild(el('h3', null, c.name));
       const when = [c.date ? 'Issued ' + shortDate(c.date) : '', c.expires ? (c.expires < new Date().toISOString().slice(0, 7) ? 'Expired ' : 'Valid until ') + shortDate(c.expires) : ''].filter(Boolean).join(' · ');
       if (when) a.appendChild(el('p', 'when', when));
+      if (c.id) a.appendChild(el('p', 'when', 'Credential ID: ' + c.id));
       if (c.url) a.appendChild(extLink('Verify credential →', c.url, 'arrow-link'));
       box.appendChild(a);
     });

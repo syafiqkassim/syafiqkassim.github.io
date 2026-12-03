@@ -290,6 +290,7 @@ collections:
       - { name: issuer, label: Issuer, widget: string, required: false, hint: "e.g. CompTIA, Cisco, Fortinet" }
       - { name: date, label: Issued, widget: string, required: false, hint: "YYYY-MM (e.g. 2025-03) or just a year" }
       - { name: expires, label: Valid until, widget: string, required: false, hint: "YYYY-MM, or leave empty if it does not expire" }
+      - { name: credential_id, label: Credential ID, widget: string, required: false, hint: "Optional certificate or registration number, e.g. GT20080211" }
       - { name: credential_url, label: Verification link, widget: string, required: false, hint: "Optional https:// link, e.g. a Credly badge" }
 
   - name: skills
