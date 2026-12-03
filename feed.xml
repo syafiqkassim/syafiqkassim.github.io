@@ -6,7 +6,17 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Can a Computer Judge a QR Code Without Opening It? A Plain Look at a New Quishing Study</title>
+      <link>https://syafiqkassim.github.io/#a-reading-a-qr-code-without-opening-it-trad-chehab</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-reading-a-qr-code-without-opening-it-trad-chehab</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Research review</category>
+      <category>Explainable AI</category>
+      <description>A 2026 conference paper trains machine learning models to spot phishing QR codes from their pixel patterns alone, without reading the link inside. What the authors did, what they found, and what the study cannot yet tell us.</description>
+    </item>
     <item>
       <title>Why Do People Scan? What Two Field Studies Reveal About QR Phishing</title>
       <link>https://syafiqkassim.github.io/#a-why-people-scan-qr-codes-two-field-studies</link>
