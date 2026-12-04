@@ -6,7 +6,18 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Why a Phishing Page Can Get Past Your MFA: Session Tokens and Phishing-Resistant Sign-In</title>
+      <link>https://syafiqkassim.github.io/#a-why-mfa-can-be-phished-session-tokens</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-why-mfa-can-be-phished-session-tokens</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Cybersecurity</category>
+      <category>MFA</category>
+      <category>Email Security</category>
+      <description>The FBI says QR phishing often ends with stolen session tokens that get around multi-factor authentication. What a token is, which kinds of MFA can be phished, and what resists it.</description>
+    </item>
     <item>
       <title>Can a Computer Judge a QR Code Without Opening It? A Plain Look at a New Quishing Study</title>
       <link>https://syafiqkassim.github.io/#a-reading-a-qr-code-without-opening-it-trad-chehab</link>
