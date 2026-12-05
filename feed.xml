@@ -6,7 +6,27 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Can Detection Cope with Fancy QR Codes? A Plain Look at the ALFA Preprint</title>
+      <link>https://syafiqkassim.github.io/#a-fancy-qr-codes-alfa-quishing-detection</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-fancy-qr-codes-alfa-quishing-detection</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Quishing detection</category>
+      <category>Machine learning</category>
+      <description>A new preprint tests whether a structure-based detector can judge colourful, logo-filled QR codes. Its headline number looks impressive, but the tables tell a more careful story.</description>
+    </item>
+    <item>
+      <title>A Job Offer Abroad That Sounds Too Good: What Malaysians Should Check First</title>
+      <link>https://syafiqkassim.github.io/#a-overseas-job-offer-scams-malaysia-checklist</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-overseas-job-offer-scams-malaysia-checklist</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cyber awareness</category>
+      <category>Malaysia</category>
+      <category>Job scams</category>
+      <description>The Foreign Minister told Parliament on 3 December 2026 that 1,798 Malaysians caught in overseas job-offer scams have been brought home. Here is how the trap works and what to check before you say yes.</description>
+    </item>
     <item>
       <title>Why a Phishing Page Can Get Past Your MFA: Session Tokens and Phishing-Resistant Sign-In</title>
       <link>https://syafiqkassim.github.io/#a-why-mfa-can-be-phished-session-tokens</link>
