@@ -1,0 +1,7 @@
+{
+ "slug": "explaining-qr-detector-shap-lime-qrnet",
+ "kicker": "QUISHING · EXPLAINABLE AI",
+ "title_html": "Can a Warning <em>Explain Itself?</em>",
+ "subtitle": "SHAP, LIME and a new QR phishing detector",
+ "panel_html": "<div class=\"card\">\n <div class=\"row warn\" style=\"margin-bottom:22px\"><span class=\"t-red\" style=\"font-weight:600\">&#9888; Risky code. Do not open.</span><span class=\"badge amber\">Why?</span></div>\n <div class=\"flex\" style=\"gap:26px\">\n  <div style=\"position:relative\">{{qr}}<div style=\"position:absolute;inset:16px;border-radius:6px;background:radial-gradient(circle at 70% 48%, rgba(245,166,35,.75), rgba(240,106,106,.35) 30%, transparent 58%);mix-blend-mode:screen\"></div></div>\n  <div class=\"flex col\" style=\"gap:12px;font-size:19px\">\n   <span class=\"label\" style=\"margin:0\">Where it looked</span>\n   <span><span class=\"t-amber\">&#9632;</span> Right and centre-right</span>\n   <span class=\"t-muted\"><span style=\"color:#2a3a4a\">&#9632;</span> Left side: less often</span>\n   <span class=\"badge ghost\" style=\"align-self:flex-start;margin-top:6px\">LIME · SHAP +3</span>\n  </div></div>\n <div class=\"flex between\" style=\"margin-top:24px\"><div><div class=\"label\" style=\"margin:0 0 4px\">Accuracy</div><span class=\"big t-teal\" style=\"font-size:44px\">90.53%</span></div>\n <div><div class=\"label\" style=\"margin:0 0 4px\">ROC-AUC</div><span class=\"big t-teal\" style=\"font-size:44px\">96.81%</span></div></div>\n <div class=\"note\">Illustration · Source: QRNet preprint, 2026</div></div>"
+}

@@ -1,0 +1,7 @@
+{
+ "slug": "fancy-qr-codes-alfa-quishing-detection",
+ "kicker": "QUISHING · RESEARCH EXPLAINED",
+ "title_html": "Can Detection Cope with <em>Fancy QR Codes?</em>",
+ "subtitle": "A plain look at the ALFA preprint",
+ "panel_html": "<div class=\"card\">\n <div class=\"flex\" style=\"gap:28px;align-items:center\">\n  <div style=\"filter:hue-rotate(0deg)\">{{qr}}</div>\n  <div class=\"flex col\" style=\"gap:10px;font-size:20px\">\n   <span class=\"badge amber\" style=\"align-self:flex-start\">Fancy design</span>\n   <span class=\"t-muted\">Custom shapes</span><span class=\"t-muted\">Several colours</span><span class=\"t-muted\">Logos</span>\n  </div></div>\n <div class=\"label\" style=\"margin-top:24px\">Test set · 100 fancy codes</div>\n <div class=\"row\"><span>Phishing codes</span><span class=\"badge teal\">44 / 50 caught</span></div>\n <div class=\"row warn\"><span>Legitimate codes</span><span class=\"badge red\">27 / 50 flagged</span></div>\n <div class=\"note\">With the FAST repair step · Source: ALFA preprint</div></div>"
+}

@@ -46,6 +46,8 @@ The owner can also edit articles himself through **Sveltia CMS** at https://syaf
 
 `image`, `image_alt` and `image_caption` are optional. Images are stored in `images/articles/` (the CMS uploads there and converts to WebP, max 1600px). The site only shows `image` values starting with `/images/` or `https://`, always cropped to 16:9 (`.cover`): a 13rem thumbnail beside the title in the list (above it under 560px) and full width at the top of the article. Recommended upload: 1600 × 900 px landscape. `image_whole: true` adds class `whole` (object-fit: contain on a plain background) for square images, diagrams and charts.
 
+Cover images (owner's request, Dec 2026: every new article gets a cover in the same title-card style). Write a spec in `.github/cover/specs/<slug>.json` (`slug`, `kicker`, `title_html` with `<em>` for the amber words, optional `subtitle`, `panel_html` for the right-hand card) and run `python3 .github/scripts/make_cover.py .github/cover/specs/<slug>.json --png "<draft doc title>.png"`. It renders `.github/cover/template.html` with headless Chrome/Chromium into `images/articles/<slug>.webp` (1600×840). Set `image`, a descriptive `image_alt` and `image_whole: false`. Panel content must match facts in the article (cite the source in a `.note`) and use no real logos, brand names, phone numbers or domains; `{{qr}}` draws a decorative QR that does not scan.
+
 Body format (mini-markdown, parsed by `renderBody`):
 - Blank line (`\n\n`) between blocks.
 - `## ` at the start of a block = heading. A block where every line starts with `- ` = bullet list.
