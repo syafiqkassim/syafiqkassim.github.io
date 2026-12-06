@@ -6,7 +6,27 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Can a Warning Explain Itself? SHAP, LIME and a New QR Phishing Detector</title>
+      <link>https://syafiqkassim.github.io/#a-explaining-qr-detector-shap-lime-qrnet</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-explaining-qr-detector-shap-lime-qrnet</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Explainable AI</category>
+      <category>Cybersecurity</category>
+      <description>What SHAP and LIME are, in plain words, and what they showed about QRNet, a November 2026 preprint that spots QR phishing from the image alone. Includes where the model struggled.</description>
+    </item>
+    <item>
+      <title>Parcels You Never Ordered: Online Shopping and COD Scams Before 12.12</title>
+      <link>https://syafiqkassim.github.io/#a-online-shopping-scams-cod-12-12-malaysia</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-online-shopping-scams-cod-12-12-malaysia</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cyber awareness</category>
+      <category>Malaysia</category>
+      <category>Online shopping scams</category>
+      <description>Malaysia has seen rising cash-on-delivery complaints and online purchase fraud. What the figures show, and practical steps to shop safely before 12.12.</description>
+    </item>
     <item>
       <title>Can Detection Cope with Fancy QR Codes? A Plain Look at the ALFA Preprint</title>
       <link>https://syafiqkassim.github.io/#a-fancy-qr-codes-alfa-quishing-detection</link>
