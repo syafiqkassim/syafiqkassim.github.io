@@ -1,0 +1,7 @@
+{
+ "slug": "parking-qr-code-stickers-check-before-you-pay",
+ "kicker": "QUISHING · SAFETY GUIDE",
+ "title_html": "Is That Parking <em>QR Code</em> <em>Real?</em>",
+ "subtitle": "Check who is paid before you scan and pay",
+ "panel_html": "<div class=\"card\">\n <div class=\"dash\"><div class=\"flex between\"><span class=\"mono t-muted\" style=\"font-size:16px\">Pay & display · Bay 12</span><span class=\"badge amber\">SCAN TO PAY</span></div>\n <div style=\"margin-top:16px\"><span class=\"badge red\">Sticker on top?</span><div class=\"t-muted\" style=\"font-size:19px;margin-top:12px\">Feel the sign. A second layer is a warning.</div></div></div>\n <div class=\"label\" style=\"margin-top:24px\">Check before you pay</div>\n <div style=\"font-size:20px\"><div class=\"flex between\"><span>Sticker over the code</span><span class=\"mono t-amber\">1</span></div>\n <div class=\"flex between\" style=\"margin-top:8px\"><span>Receiver is a person's name</span><span class=\"mono t-amber\">2</span></div>\n <div class=\"flex between\" style=\"margin-top:8px\"><span>Paid already? Call 997</span><span class=\"mono t-amber\">3</span></div></div>\n <div class=\"note\">Source: RinggitPlus, 12 Nov 2026; City of Mississauga, 24 Apr 2026</div></div>"
+}
