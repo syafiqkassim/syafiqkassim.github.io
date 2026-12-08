@@ -6,7 +6,17 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Can a Scanner App Help You Spot a Fake? A Plain Look at SEQR</title>
+      <link>https://syafiqkassim.github.io/#a-usable-secure-qr-scanner-seqr-chi-2026</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-usable-secure-qr-scanner-seqr-chi-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Cybersecurity</category>
+      <category>Research explained</category>
+      <description>A CHI 2026 study tested SEQR, a QR scanner that shows the main domain and a risk level. In an online test with 556 people, SEQR users answered 93.35% of scans correctly, against 75.24% for a simulated iOS scanner and 65.11% for Samsung. What the study found, and its limits.</description>
+    </item>
     <item>
       <title>Is That Parking QR Code Real? Check Before You Pay</title>
       <link>https://syafiqkassim.github.io/#a-parking-qr-code-stickers-check-before-you-pay</link>
