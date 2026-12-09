@@ -1,0 +1,7 @@
+{
+ "slug": "fake-hr-leave-email-year-end-phishing-malaysia",
+ "kicker": "CYBER AWARENESS · EMAIL PHISHING",
+ "title_html": "A Fake HR Email About Your <em>Annual Leave</em>",
+ "subtitle": "What to check before you click",
+ "panel_html": "<div class=\"card\">\n <div class=\"dash\"><div class=\"flex between\"><span class=\"mono t-muted\" style=\"font-size:16px\">Email · HR Admin</span><span class=\"badge red\">PHISHING</span></div>\n <div style=\"font-size:22px;margin-top:14px\">Action Required: 2026 Annual Leave Compliance Report</div>\n <div style=\"margin-top:14px\"><span class=\"badge amber\">leave-status.xls</span> <span class=\"t-muted\">Really a web link</span></div></div>\n <div class=\"mono t-muted\" style=\"margin-top:22px;letter-spacing:.2em\">IF YOU CLICKED</div>\n <div class=\"flex between\" style=\"margin-top:12px\"><span>Lost money? Call the NSRC</span><span class=\"t-amber\">997</span><span></span></div>\n <div class=\"flex between\" style=\"margin-top:10px\"><span>Report within</span><span class=\"t-amber\">24 hours</span></div>\n <div class=\"note\">Source: The Rakyat Post, 30 Nov 2026; MyGovernment portal</div>\n</div>"
+}
