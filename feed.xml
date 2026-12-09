@@ -6,7 +6,17 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>The Step After the Scan: Why We Skip Checking</title>
+      <link>https://syafiqkassim.github.io/#a-skip-the-check-after-scanning-qr-code</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-skip-the-check-after-scanning-qr-code</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Cybersecurity</category>
+      <category>Research explained</category>
+      <description>A small Japanese study found that almost everyone who scanned a QR code skipped checking the address afterwards. What the study found, a five-checkpoint habit from a literature review, and what Malaysian police say about the step after the scan.</description>
+    </item>
     <item>
       <title>Can a Scanner App Help You Spot a Fake? A Plain Look at SEQR</title>
       <link>https://syafiqkassim.github.io/#a-usable-secure-qr-scanner-seqr-chi-2026</link>
