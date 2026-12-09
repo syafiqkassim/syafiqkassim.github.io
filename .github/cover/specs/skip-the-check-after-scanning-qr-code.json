@@ -1,0 +1,7 @@
+{
+ "slug": "skip-the-check-after-scanning-qr-code",
+ "kicker": "QUISHING · RESEARCH EXPLAINED",
+ "title_html": "The <em>Step After</em> the Scan: Why We Skip <em>Checking</em>",
+ "subtitle": "What a small Japanese study found, and five checkpoints to use",
+ "panel_html": "<div class=\"card\"><div class=\"flex between\"><span class=\"label\" style=\"margin:0\">Observed in 20 participants</span><span class=\"badge amber\">Think-aloud study</span></div><div style=\"margin-top:22px\"><div class=\"flex between\" style=\"font-size:22px\"><span>Never thought QR could be an attack</span><span class=\"mono t-amber\">14</span></div><div class=\"bar\" style=\"margin-top:8px\"><i style=\"width:70%;background:var(--amber)\"></i></div></div><div style=\"margin-top:22px\"><div class=\"flex between\" style=\"font-size:22px\"><span>Scanned out of curiosity</span><span class=\"mono t-amber\">15</span></div><div class=\"bar\" style=\"margin-top:8px\"><i style=\"width:75%;background:var(--amber)\"></i></div></div><div style=\"margin-top:22px\"><div class=\"flex between\" style=\"font-size:22px\"><span>Did not check the address after scanning</span><span class=\"mono t-red\">18</span></div><div class=\"t-muted\" style=\"font-size:17px;margin-top:6px\">of the people who scanned</div></div><div class=\"note\">Source: Takahara et al., SOUPS 2026 poster (N = 20)</div></div>"
+}
