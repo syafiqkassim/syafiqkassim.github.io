@@ -6,7 +6,17 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>A Ticket Is Just a QR Code: What Concert Fans Should Check Before Paying</title>
+      <link>https://syafiqkassim.github.io/#a-concert-ticket-qr-codes-screenshots-malaysia-checklist</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-concert-ticket-qr-codes-screenshots-malaysia-checklist</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Malaysia</category>
+      <category>Cyber awareness</category>
+      <description>Fake sellers, copied screenshots and altered PDFs all use QR codes to sell tickets that do not work. Here is what Malaysian police and one ticketing company said, and a short checklist to use before you pay.</description>
+    </item>
     <item>
       <title>The Step After the Scan: Why We Skip Checking</title>
       <link>https://syafiqkassim.github.io/#a-skip-the-check-after-scanning-qr-code</link>
