@@ -163,7 +163,7 @@ collections:
         label: Type
         widget: select
         options: [Work, Side project, Lab, Research]
-        hint: "Work = done in your job; Side project = built for someone else outside work; Lab = personal/home lab; Research = part of your PhD."
+        hint: "Work = done in your job; Side project = built for someone else outside work; Lab = personal/home lab; Research = part of your research work."
       - name: period
         label: Period
         widget: string
@@ -273,7 +273,7 @@ collections:
     identifier_field: qualification
     summary: "{{period}} · {{qualification}}"
     fields:
-      - { name: qualification, label: Qualification, widget: string, hint: "e.g. Doctor of Philosophy (Information Technology)" }
+      - { name: qualification, label: Qualification, widget: string, hint: "e.g. Master of Science (Information Technology)" }
       - { name: institution, label: Institution, widget: string, required: false, hint: "e.g. School of Computing, Universiti Utara Malaysia" }
       - { name: period, label: Period, widget: string, required: false, hint: "e.g. 2023 – present, or 2016 – 2019" }
       - { name: note, label: Note, widget: text, required: false, hint: "Optional: thesis title, CGPA, honours or award." }
@@ -308,9 +308,9 @@ collections:
         field: { name: item, label: Skill, widget: string }
 
   - name: milestones
-    label: PhD journey
+    label: Research milestones
     label_singular: Milestone
-    description: PhD milestones shown as a timeline in the Research section, in the order listed here (oldest first).
+    description: Research milestones shown as a timeline in the Research section, in the order listed here (oldest first).
     file: data/milestones.json
     identifier_field: title
     summary: "{{date}} · {{title}} ({{status}})"

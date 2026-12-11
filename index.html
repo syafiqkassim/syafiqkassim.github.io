@@ -443,7 +443,7 @@
   .avatar { width: 6.5rem; height: 6.5rem; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); box-shadow: 0 0 0 6px var(--accent-soft), var(--shadow); background: var(--surface-2); }
   @media (max-width: 560px) { .avatar { width: 5.25rem; height: 5.25rem; } }
 
-  /* Data-driven sub-blocks: education, certifications, skills, PhD journey, publications, talks */
+  /* Data-driven sub-blocks: education, certifications, skills, research milestones, publications, talks */
   .sub { display: grid; gap: 0.85rem; }
   .timeline { list-style: none; margin: 0 0 0 0.45rem; padding: 0; border-left: 2px solid var(--line); display: grid; }
   .timeline li { position: relative; padding: 0 0 1.4rem 1.5rem; display: grid; gap: 0.2rem; min-width: 0; }
@@ -723,7 +723,7 @@
     <div class="wrap">
       <div class="sec-head"><span class="idx">03 / RESEARCH</span><h2>Research</h2></div>
       <div class="content">
-        <p class="reveal">From January 2025 I carried out PhD research in Information Technology at the School of Computing, UUM, on how AI can detect phishing delivered through QR codes and explain its decisions to the people who rely on it. I keep following this area and write about it in my articles.</p>
+        <p class="reveal">Since 2025 my research has focused on how AI can detect phishing delivered through QR codes, and how its decisions can be explained to the people who rely on it. I keep following this area and write about it in my articles.</p>
         <div class="interests reveal">
           <span class="label">Research interests</span>
           <ul class="chips accent">
@@ -743,16 +743,6 @@
           <p class="lab-foot">Scenarios and web addresses are made up for this exercise. Don't visit them.</p>
         </div>
 
-        <div class="callout reveal">
-          <span class="label">Research programme</span>
-          <dl>
-            <dt>Programme</dt><dd>PhD research (Information Technology)</dd>
-            <dt>Period</dt><dd>Jan 2025 – 2026</dd>
-            <dt>School</dt><dd>School of Computing (SOC)</dd>
-            <dt>College</dt><dd>College of Arts and Sciences, UUM</dd>
-            <dt>Campus</dt><dd>Sintok, Kedah, Malaysia</dd>
-          </dl>
-        </div>
         <div class="sub" id="ms-wrap" hidden>
           <span class="label">Research milestones</span>
           <ol class="timeline" id="ms-list"></ol>
@@ -1229,7 +1219,7 @@
     .catch(() => {});
 
   // ---- Extra data files (all optional; each block stays hidden while its file is empty) ----
-  // profile.json (photo, CV, links), education, certifications, skills, milestones (PhD journey), publications, talks.
+  // profile.json (photo, CV, links), education, certifications, skills, milestones (research milestones), publications, talks.
   const val = v => (typeof v === 'string') ? v.trim() : (typeof v === 'number' ? String(v) : '');
   const httpsUrl = v => /^https:\/\/\S+$/.test(val(v)) ? val(v) : '';
   const siteFile = (v, dirs) => { const x = val(v); return (/^https:\/\/\S+$/.test(x) || dirs.some(d => x.startsWith(d) && /^\S+$/.test(x))) ? x : ''; };
@@ -1658,7 +1648,7 @@
       go('work');
     },
     research() {
-      line('PhD research (IT), UUM, Jan 2025 – 2026', 'cy');
+      line('Research: QR code phishing and explainable AI', 'cy');
       line('How AI can detect phishing delivered through QR codes, and how to explain its decisions to the people who rely on it.');
       rich([['Try it yourself: type ', 'dim'], ['lab', 'hi']]);
       go('research');
