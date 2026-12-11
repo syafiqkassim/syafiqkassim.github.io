@@ -1,0 +1,7 @@
+{
+ "slug": "split-nested-text-qr-codes-email-filters",
+ "kicker": "QUISHING · EXPLAINER",
+ "title_html": "One Code, <em>Two Pictures</em>: How Quishing Emails Hide QR Codes",
+ "subtitle": "Three tricks that stop email filters from finding the code",
+ "panel_html": "<div class=\"card\"><div class=\"label\">What the filter sees vs. what you see</div><div class=\"row\" style=\"margin-top:14px\"><span>Drawn with text characters</span><span class=\"badge amber\">Not an image</span></div><div class=\"row\"><span>Cut into two images</span><span class=\"badge amber\">2 harmless halves</span></div><div class=\"row warn\"><span>Code inside a code</span><span class=\"badge red\">Two answers</span></div><div class=\"flex\" style=\"gap:22px;align-items:center;margin-top:20px\"><div>{{qr}}</div><div class=\"flex col\" style=\"gap:8px;font-size:20px\"><span class=\"t-teal\">On screen: one normal code</span><span class=\"t-muted\">To the filter: no QR code found</span></div></div><div class=\"note\">Source: Barracuda threat reports, Oct 2024 and Aug 2025</div></div>"
+}

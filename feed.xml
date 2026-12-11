@@ -6,7 +6,17 @@
     <atom:link href="https://syafiqkassim.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>One Code, Two Pictures: How Quishing Emails Hide QR Codes from Filters</title>
+      <link>https://syafiqkassim.github.io/#a-split-nested-text-qr-codes-email-filters</link>
+      <guid isPermaLink="true">https://syafiqkassim.github.io/#a-split-nested-text-qr-codes-email-filters</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Cybersecurity</category>
+      <category>Email security</category>
+      <description>An email filter has to find a QR code before it can check it. Barracuda has documented codes drawn with text characters, split into two images and hidden inside another code. How the three tricks work and what they mean for readers.</description>
+    </item>
     <item>
       <title>A Ticket Is Just a QR Code: What Concert Fans Should Check Before Paying</title>
       <link>https://syafiqkassim.github.io/#a-concert-ticket-qr-codes-screenshots-malaysia-checklist</link>
