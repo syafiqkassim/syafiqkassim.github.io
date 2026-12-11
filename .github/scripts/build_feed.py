@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
 
-SITE = "https://syafiqkassim.github.io/"
+SITE = "https://syafiqkassim.uk/"
 
 def rfc822(day):
     try:

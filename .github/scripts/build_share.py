@@ -16,7 +16,7 @@ import os
 import shutil
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-SITE = "https://syafiqkassim.github.io"
+SITE = "https://syafiqkassim.uk"
 W, H = 1200, 630
 FONTS = os.path.join(os.path.dirname(__file__), "..", "fonts")
 BG, INK, MUTED, ACCENT, LINE = (10, 15, 20), (230, 238, 242), (143, 161, 171), (52, 211, 153), (24, 33, 40)
@@ -90,7 +90,7 @@ def title_card(a, out):
 
     d.line([(80, H - 100), (W - 80, H - 100)], fill=(31, 44, 53), width=2)
     d.text((80, H - 74), "Syafiq Kassim", font=font("SpaceGrotesk.ttf", 30, "Bold"), fill=INK)
-    foot = "syafiqkassim.github.io"
+    foot = "syafiqkassim.uk"
     d.text((W - 80 - d.textlength(foot, font=mono), H - 68), foot, font=mono, fill=MUTED)
     img.save(out, "JPEG", quality=86, optimize=True, progressive=True)
 

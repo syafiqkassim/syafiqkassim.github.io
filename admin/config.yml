@@ -1,5 +1,5 @@
 # Sveltia CMS config for syafiqkassim.github.io
-# Admin page: https://syafiqkassim.github.io/admin/
+# Admin page: https://syafiqkassim.uk/admin/
 # Sign in with "Sign In with Token" (GitHub fine-grained token, this repo only, Contents: Read and write).
 # Never put the token in this file: it is public.
 
@@ -12,8 +12,8 @@ backend:
     update: "Update article: {{slug}}"
     delete: "Delete article: {{slug}}"
 
-site_url: https://syafiqkassim.github.io
-display_url: https://syafiqkassim.github.io
+site_url: https://syafiqkassim.uk
+display_url: https://syafiqkassim.uk
 media_folder: /images
 public_folder: /images
 
