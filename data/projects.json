@@ -73,6 +73,24 @@
     ]
   },
   {
+    "title": "Website and content system for a university staff association (PERISAI UUM)",
+    "type": "Side project",
+    "period": "2026 – present",
+    "role": "Set up and maintain, as the association's Committee Member (Media)",
+    "challenge": "PERISAI, an association for university staff who have children with special needs, needed a public website where the committee could post announcements and update its information without editing code, and where members could check their membership, at no hosting cost.",
+    "actions": "Set up a single-page website on GitHub Pages with sections on the association, its programmes, committee, announcements and contact details. All content lives in one JSON file that committee members edit through a built-in admin panel, which saves changes to the repository through the GitHub API. Added a membership check page backed by Google Sheets and Google Apps Script, and a share page with a poster for each announcement so links preview properly when shared on WhatsApp.",
+    "result": "The committee can publish announcements and update committee profiles from the admin panel without touching code, and members can check their membership online.",
+    "tools": [
+      "HTML/CSS/JavaScript",
+      "GitHub Pages",
+      "GitHub API",
+      "Google Apps Script",
+      "Google Sheets"
+    ],
+    "link": "https://perisaiuum.github.io",
+    "link_label": "perisaiuum.github.io"
+  },
+  {
     "title": "Personal academic website for a PhD applicant",
     "type": "Side project",
     "period": "2026 – present",
