@@ -6,7 +6,17 @@
     <atom:link href="https://syafiqkassim.uk/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Can a Picture Tell You if a QR Code Is Safe? What the CIC-Trap4Phish Dataset Shows</title>
+      <link>https://syafiqkassim.uk/#a-qr-code-picture-vs-address-cic-trap4phish</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-qr-code-picture-vs-address-cic-trap4phish</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+      <category>QR phishing</category>
+      <category>Cybersecurity</category>
+      <category>Research explained</category>
+      <description>A new dataset tested whether computers can judge a QR code from its picture or from the web address inside it. The address won clearly, and the reasons are useful for everyday scanning.</description>
+    </item>
     <item>
       <title>One Code, Two Pictures: How Quishing Emails Hide QR Codes from Filters</title>
       <link>https://syafiqkassim.uk/#a-split-nested-text-qr-codes-email-filters</link>
