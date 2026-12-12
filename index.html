@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Syafiq Kassim</title>
-<meta property="og:title" content="Syafiq Kassim, Gtech. | Data centre, infrastructure and cybersecurity professional">
-<meta property="og:description" content="IT professional in infrastructure and security operations: network and server monitoring, web application firewall and endpoint security. EXIN Data Centre Foundation certified, Graduate Technologist (MBOT), with a research interest in QR code phishing.">
+<meta property="og:title" content="Syafiq Kassim, Gtech. | IT operations, infrastructure and security monitoring">
+<meta property="og:description" content="IT operations professional: network and server monitoring, endpoint and network security operations, web application firewall cover and SLA reporting. EXIN Data Centre Foundation certified, MSc in Information Technology.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://syafiqkassim.uk/">
 <meta property="og:image" content="https://syafiqkassim.uk/images/og-image.png">
@@ -27,15 +27,15 @@
   "honorificSuffix": "Gtech.",
   "url": "https://syafiqkassim.uk/",
   "image": "https://syafiqkassim.uk/images/og-image.png",
-  "description": "IT professional in infrastructure and security operations, EXIN Data Centre Foundation certified, with a research interest in QR code phishing and explainable AI.",
+  "description": "IT operations professional in infrastructure monitoring and security operations, EXIN Data Centre Foundation certified, with interests in QR code phishing and human-centred computing.",
   "jobTitle": "Assistant IT Officer",
-  "knowsAbout": ["Data centre", "IT infrastructure", "Network monitoring", "Security operations", "Web application firewall", "Cybersecurity", "QR code phishing", "Explainable AI"],
+  "knowsAbout": ["IT operations", "Data centre", "IT infrastructure", "Network monitoring", "Server monitoring", "Nagios", "SolarWinds", "Security operations", "Endpoint security", "Web application firewall", "Cybersecurity", "QR code phishing", "Human-computer interaction"],
   "knowsLanguage": ["ms", "en"],
   "address": { "@type": "PostalAddress", "addressLocality": "Sintok", "addressRegion": "Kedah", "addressCountry": "MY" },
   "sameAs": ["https://scholar.google.com/citations?user=qszH-ScAAAAJ"]
 }
 </script>
-<meta name="description" content="Syafiq Kassim, Gtech. IT professional in infrastructure and security operations: network and server monitoring, web application firewall and endpoint security. EXIN Data Centre Foundation certified, Graduate Technologist (MBOT), with a research interest in QR code phishing and explainable AI.">
+<meta name="description" content="Syafiq Kassim, Gtech. IT operations professional specialising in network and server monitoring, endpoint and network security operations, and service availability reporting. EXIN Data Centre Foundation certified, MSc in Information Technology, with an interest in human-centred, low-cognitive-load tools.">
 <meta name="theme-color" content="#0A0F14">
 <script>
   // Apply a saved theme before first paint to avoid a flash.
@@ -443,6 +443,23 @@
   .avatar { width: 6.5rem; height: 6.5rem; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); box-shadow: 0 0 0 6px var(--accent-soft), var(--shadow); background: var(--surface-2); }
   @media (max-width: 560px) { .avatar { width: 5.25rem; height: 5.25rem; } }
 
+  /* Hero quick facts (scannable in seconds) */
+  .tagline { font-size: 1.02rem; color: var(--ink); max-width: 46ch; border-left: 3px solid var(--accent); padding-left: 0.9rem; }
+  .facts-strip { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
+  .facts-strip li { padding: 0.85rem 1.1rem; display: grid; gap: 0.15rem; min-width: 0; border-top: 1px solid var(--line); }
+  .facts-strip li:nth-child(-n+2) { border-top: 0; }
+  .facts-strip li:nth-child(even) { border-left: 1px solid var(--line); }
+  .facts-strip strong { font-weight: 500; font-size: 0.97rem; line-height: 1.4; }
+  @media (max-width: 560px) { .facts-strip { grid-template-columns: 1fr; } .facts-strip li:nth-child(2) { border-top: 1px solid var(--line); } .facts-strip li:nth-child(even) { border-left: 0; } }
+  /* Expertise: skill groups as cards */
+  #expertise .skill-groups { grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
+  #expertise .skill-group { display: grid; grid-template-columns: 1fr; gap: 0.75rem; align-content: start; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: var(--radius); padding: 1.1rem 1.2rem 1.25rem; }
+  #expertise .skill-group h3 { font-size: 1.05rem; padding-top: 0; }
+  /* Longer-term direction card */
+  .direction { display: grid; gap: 0.85rem; border: 1px dashed var(--line-strong); border-radius: var(--radius); background: var(--surface); padding: 1.3rem 1.4rem 1.4rem; }
+  .direction h3 { font-size: 1.15rem; }
+  .star .focus dt { color: var(--accent); }
+
   /* Data-driven sub-blocks: education, certifications, skills, research milestones, publications, talks */
   .sub { display: grid; gap: 0.85rem; }
   .timeline { list-style: none; margin: 0 0 0 0.45rem; padding: 0; border-left: 2px solid var(--line); display: grid; }
@@ -509,7 +526,7 @@
     .js .reveal.in { opacity: 1; transform: none; }
     .hero-copy > * { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
     .hero-copy > *:nth-child(2) { animation-delay: .05s; } .hero-copy > *:nth-child(3) { animation-delay: .1s; }
-    .hero-copy > *:nth-child(4) { animation-delay: .15s; } .hero-copy > *:nth-child(5) { animation-delay: .2s; } .hero-copy > *:nth-child(6) { animation-delay: .25s; }
+    .hero-copy > *:nth-child(4) { animation-delay: .15s; } .hero-copy > *:nth-child(5) { animation-delay: .2s; } .hero-copy > *:nth-child(6) { animation-delay: .25s; } .hero-copy > *:nth-child(7) { animation-delay: .3s; }
     .terminal { animation: rise .8s .2s cubic-bezier(.2,.7,.2,1) both; }
     @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
   }
@@ -524,13 +541,14 @@
       <nav id="site-nav" aria-label="Sections">
         <ul>
           <li><a href="#about">About</a></li>
-          <li><a href="#work">Work</a></li>
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#work">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#credentials">Credentials</a></li>
-          <li><a href="#training">Training</a></li>
           <li><a href="#research">Research</a></li>
+          <li><a href="#credentials">Qualifications</a></li>
+          <li><a href="#training">Training</a></li>
           <li><a href="#writing">Writing</a></li>
-          <li><a href="#csr">CSR</a></li>
+          <li><a href="#csr">Community</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -550,26 +568,26 @@
     <div class="wrap">
       <div class="hero-copy">
         <img class="avatar" id="avatar" alt="" width="104" height="104" decoding="async" hidden>
-        <span class="status-pill"><span class="dot" aria-hidden="true"></span>Data centre · Cybersecurity · IT operations</span>
+        <span class="status-pill"><span class="dot" aria-hidden="true"></span>IT operations · Infrastructure · Security monitoring</span>
         <h1>Syafiq Kassim<span class="post">Gtech.</span></h1>
-        <p class="role-line" aria-live="off"><span class="pfx">&gt; </span><span id="role-text">Infrastructure and security operations</span><span class="caret" aria-hidden="true"></span></p>
-        <p class="lede"><strong>IT professional in infrastructure and security operations</strong>, with hands-on network and server monitoring, web application firewall and endpoint security work at a Malaysian public university. EXIN Data Centre Foundation certified, with a research interest in QR code phishing.</p>
+        <p class="role-line" aria-live="off"><span class="pfx">&gt; </span><span id="role-text">IT operations and resilient infrastructure</span><span class="caret" aria-hidden="true"></span></p>
+        <p class="lede"><strong>IT operations professional focused on resilient infrastructure</strong>: network and server monitoring, endpoint and network security operations, and clear service availability reporting.</p>
+        <p class="tagline">I also build lightweight, human-centred tools that make operational work easier to follow.</p>
         <div class="cta">
-          <a class="btn primary" href="#contact">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            Get in touch</a>
+          <a class="btn primary" href="#work">View operational experience
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn" href="#projects">Explore applied projects</a>
           <a class="btn" id="cv-btn" href="#" download hidden>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
             Download CV</a>
-          <a class="btn" href="#research">Try the QR phishing lab
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn" href="#contact">Contact</a>
         </div>
-        <div class="stats" aria-label="At a glance">
-          <div class="stat"><span class="num" data-count="training">0</span><span class="label">Training programmes</span></div>
-          <div class="stat"><span class="num" data-count="security">0</span><span class="label">Of them in security</span></div>
-          <div class="stat"><span class="num" data-count="articles">0</span><span class="label">Articles</span></div>
-          <div class="stat"><span class="num" data-count="csr">0</span><span class="label">Community roles</span></div>
-        </div>
+        <ul class="facts-strip" aria-label="At a glance">
+          <li><span class="label">Current role</span><strong>Assistant IT Officer, Malaysian public university (2022 – present)</strong></li>
+          <li><span class="label">Focus</span><strong>Monitoring · Security operations · Data centre</strong></li>
+          <li><span class="label">Certified</span><strong>EXIN Data Centre Foundation · Gtech. (MBOT)</strong></li>
+          <li><span class="label">Education</span><strong>MSc Information Technology</strong></li>
+        </ul>
       </div>
 
       <div class="terminal" id="terminal">
@@ -594,13 +612,13 @@
     <div class="wrap">
       <div class="sec-head"><span class="idx">01 / ABOUT</span><h2>About</h2></div>
       <div class="content">
-        <p class="reveal">I'm Syafiq Kassim, an IT professional working in infrastructure and security operations at a Malaysian public university. My day-to-day work covers network and server monitoring, endpoint and network security monitoring, service availability reporting against SLAs, and backup administration of a web application firewall. I hold the EXIN Data Centre Foundation certificate and am building my career in data centre and cybersecurity roles. I also research QR code phishing and explainable AI, and write about everyday cyber threats for a general audience.</p>
-        <p class="reveal">I'm registered with the Malaysia Board of Technologists as a Graduate Technologist, which recognises professional competence in applied technology and commits me to its code of conduct and continuing professional development. Outside work and research, I'm active in raising awareness of neurodiversity, with a particular interest in ADHD in adults.</p>
+        <p class="reveal">I'm Syafiq Kassim, an IT operations professional at a Malaysian public university. My work keeps the network, servers and core services that staff and students rely on visible and accounted for: continuous monitoring, first-level incident troubleshooting, endpoint and network security monitoring, and regular availability reporting against SLAs for management. I hold the EXIN Data Centre Foundation certificate and an MSc in Information Technology, and I'm building my career in data centre, infrastructure and security operations.</p>
+        <p class="reveal">Alongside operations work, I build small, practical tools, such as a shared incident log for network switch outages and a website that non-technical committee members can update themselves. I care about how these tools feel to use: clear layouts, fewer steps and less to remember. I'm registered with the Malaysia Board of Technologists as a Graduate Technologist, and outside work I help raise awareness of neurodiversity, with a particular interest in ADHD in adults.</p>
         <div class="focus">
           <article class="card reveal">
             <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></span>
-            <h3>Data centre and infrastructure</h3>
-            <p>Network and server monitoring, availability reporting and troubleshooting at institutional scale, backed by EXIN Data Centre Foundation certification.</p>
+            <h3>Infrastructure and monitoring</h3>
+            <p>Network and server monitoring, alerting, availability reporting and troubleshooting at institutional scale, backed by EXIN Data Centre Foundation certification.</p>
           </article>
           <article class="card reveal">
             <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
@@ -609,16 +627,25 @@
           </article>
           <article class="card reveal">
             <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg></span>
-            <h3>QR code phishing research</h3>
-            <p>How "quishing" attacks work, why people fall for them, and how AI can detect them and explain its decisions.</p>
+            <h3>Human-centred tools</h3>
+            <p>Lightweight web tools and workflows designed to lower cognitive load: one place to look, fewer steps and clear status at a glance.</p>
           </article>
         </div>
       </div>
     </div>
   </section>
+  <section class="block" id="expertise" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="idx">02 / EXPERTISE</span><h2>Expertise</h2></div>
+      <div class="content">
+        <p class="quiet">Core technical and operational skills, grouped by area. Notes in brackets show where a skill comes from training, a proof of concept or a backup role rather than day-to-day ownership.</p>
+        <div class="skill-groups" id="skills-list"></div>
+      </div>
+    </div>
+  </section>
   <section class="block" id="work">
     <div class="wrap">
-      <div class="sec-head"><span class="idx">07 / WORK</span><h2>Work</h2></div>
+      <div class="sec-head"><span class="idx">03 / EXPERIENCE</span><h2>Experience</h2></div>
       <div class="content">
         <aside class="notice reveal" role="note" aria-label="Disclaimer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><div><strong>Personal website &middot; Disclaimer</strong><p>This is my own personal website. It is <b>not an official website</b> of Universiti Utara Malaysia (UUM) or my employer, and it does not speak for them. All views and content are my own. Work projects are described in general terms only and exclude any confidential or internal information.</p></div></aside>
         <div class="roles">
@@ -629,6 +656,7 @@
             <p>Supporting the university's IT operations, from the services staff and students rely on every day to the infrastructure behind them. The role keeps me close to real users, real constraints and real systems at institutional scale.</p>
             <ul class="duties">
               <li>Monitor the university's network and servers with Nagios, and keep device configuration and inventory up to date</li>
+              <li>Previously used SolarWinds Network Performance Monitor (NPM) and Web Performance Monitor (WPM) for network and web service monitoring</li>
               <li>Monitor endpoint and network security with Sangfor Endpoint Secure, Cyber Command and Stealth Threat Analytics</li>
               <li>Track availability of key information systems against SLAs and report regularly to management</li>
               <li>Provide first-level troubleshooting for network and server incidents</li>
@@ -659,6 +687,7 @@
           <span class="label">Platforms and technologies I work with or have trained on</span>
           <ul class="chips">
             <li>Nagios Core</li>
+            <li>SolarWinds NPM and WPM</li>
             <li>Sangfor Stealth Threat Analytics</li>
             <li>Privileged Access Management (PoC)</li>
             <li>Application Performance Monitoring (PoC)</li>
@@ -680,48 +709,18 @@
   </section>
   <section class="block" id="projects" hidden>
     <div class="wrap">
-      <div class="sec-head"><span class="idx">02 / PROJECTS</span><h2>Projects</h2></div>
+      <div class="sec-head"><span class="idx">04 / APPLIED PROJECTS</span><h2>Applied projects</h2></div>
       <div class="content">
-        <p class="quiet">Systems I have built, deployed or run, from production work to personal labs and research prototypes.</p>
+        <p class="quiet">Operational systems I run and lightweight tools I have built. Where I design the tool myself, I aim to keep it simple for the people who use it: one place to look, fewer steps and nothing extra to remember.</p>
         <aside class="notice reveal" role="note" aria-label="Disclaimer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><div><strong>Personal website &middot; Disclaimer</strong><p>Not an official website of Universiti Utara Malaysia (UUM) or my employer. Work projects below are described in general terms only, exclude confidential information, and reflect my own views.</p></div></aside>
         <div class="p-tools" id="p-tools" role="group" aria-label="Filter projects"></div>
         <div class="projects" id="projects-list"></div>
       </div>
     </div>
   </section>
-  <section class="block" id="credentials" hidden>
-    <div class="wrap">
-      <div class="sec-head"><span class="idx">02 / CREDENTIALS</span><h2>Credentials</h2></div>
-      <div class="content">
-        <p class="quiet">Education, professional certifications and technical skills.</p>
-        <div class="sub" id="edu-wrap" hidden>
-          <span class="label">Education</span>
-          <ol class="timeline" id="edu-list"></ol>
-        </div>
-        <div class="sub" id="cert-wrap" hidden>
-          <span class="label">Certifications</span>
-          <div class="cert-grid" id="cert-list"></div>
-        </div>
-        <div class="sub" id="skills-wrap" hidden>
-          <span class="label">Skills</span>
-          <div class="skill-groups" id="skills-list"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="block" id="training" hidden>
-    <div class="wrap">
-      <div class="sec-head"><span class="idx">04 / TRAINING</span><h2>Training</h2></div>
-      <div class="content">
-        <p class="quiet">Courses, workshops and seminars I have attended, newest first. Filter by area or search.</p>
-        <div class="t-tools" id="t-tools" role="group" aria-label="Filter training"></div>
-        <div class="training" id="training-list"></div>
-      </div>
-    </div>
-  </section>
   <section class="block" id="research">
     <div class="wrap">
-      <div class="sec-head"><span class="idx">03 / RESEARCH</span><h2>Research</h2></div>
+      <div class="sec-head"><span class="idx">05 / RESEARCH AND DIRECTION</span><h2>Research and direction</h2></div>
       <div class="content">
         <p class="reveal">Since 2025 my research has focused on how AI can detect phishing delivered through QR codes, and how its decisions can be explained to the people who rely on it. I keep following this area and write about it in my articles.</p>
         <div class="interests reveal">
@@ -733,6 +732,19 @@
             <li>Explainable AI (XAI)</li>
           </ul>
         </div>
+
+        <aside class="direction reveal" aria-labelledby="direction-title">
+          <span class="label">Longer-term direction</span>
+          <h3 id="direction-title">Human-centred computing and cognitive ergonomics</h3>
+          <p>Running systems that people depend on has shown me how much a tool's design shapes the work of the people using it: alerts that arrive in the wrong place, dashboards with too much on them, and workflows that assume everyone takes in information the same way. Over the longer term I want to work where enterprise IT meets human–computer interaction: tools that lower cognitive load, support wellbeing at work, and are usable by a wider range of minds.</p>
+          <ul class="chips accent">
+            <li>Human–computer interaction</li>
+            <li>Cognitive ergonomics</li>
+            <li>Neuro-inclusive design</li>
+            <li>Digital health</li>
+            <li>Assistive productivity tools</li>
+          </ul>
+        </aside>
 
         <div class="lab reveal" id="lab" aria-labelledby="lab-title">
           <div class="lab-head">
@@ -760,6 +772,32 @@
       </div>
     </div>
   </section>
+  <section class="block" id="credentials" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="idx">06 / QUALIFICATIONS</span><h2>Qualifications</h2></div>
+      <div class="content">
+        <p class="quiet">Education, professional certifications and registration.</p>
+        <div class="sub" id="edu-wrap" hidden>
+          <span class="label">Education</span>
+          <ol class="timeline" id="edu-list"></ol>
+        </div>
+        <div class="sub" id="cert-wrap" hidden>
+          <span class="label">Certifications</span>
+          <div class="cert-grid" id="cert-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="block" id="training" hidden>
+    <div class="wrap">
+      <div class="sec-head"><span class="idx">04 / TRAINING</span><h2>Training</h2></div>
+      <div class="content">
+        <p class="quiet">Continuous professional development: courses, workshops and seminars I have attended, newest first. Filter by area or search.</p>
+        <div class="t-tools" id="t-tools" role="group" aria-label="Filter training"></div>
+        <div class="training" id="training-list"></div>
+      </div>
+    </div>
+  </section>
   <section class="block" id="writing">
     <div class="wrap">
       <div class="sec-head"><span class="idx">06 / WRITING</span><h2>Writing</h2></div>
@@ -776,7 +814,7 @@
   </section>
   <section class="block" id="csr" hidden>
     <div class="wrap">
-      <div class="sec-head"><span class="idx">05 / CSR</span><h2>CSR</h2></div>
+      <div class="sec-head"><span class="idx">09 / COMMUNITY</span><h2>Community</h2></div>
       <div class="content">
         <p class="quiet">Community and environmental work I take part in beyond my day job.</p>
         <div class="csr-grid" id="csr-list"></div>
@@ -789,7 +827,7 @@
       <div class="content">
         <div class="card contact-card reveal">
           <span class="label">// open channel</span>
-          <p>For cybersecurity roles, research collaboration, speaking or professional enquiries, email me directly.</p>
+          <p>For IT operations, infrastructure or security roles, collaboration or other professional enquiries, email me directly.</p>
           <div class="contact-line">
             <span class="email" id="email">syafiqkassim@gmail.com</span>
           </div>
@@ -1159,7 +1197,7 @@
       if (p.role) a.appendChild(mk('p', 'p-role', p.role));
       if (p.image) { const img = mk('img', 'p-img' + (p.image_whole ? ' whole' : '')); img.src = p.image; img.alt = p.image_alt; img.loading = 'lazy'; img.decoding = 'async'; img.width = 1600; img.height = 900; a.appendChild(img); }
       const dl = mk('dl', 'star');
-      [['Challenge', p.challenge, ''], ['What I did', p.actions, ''], ['Result', p.result, 'result']].forEach(([k, v, cls]) => {
+      [['Challenge', p.challenge, ''], ['What I did', p.actions, ''], ['Result', p.result, 'result'], ['Design focus', p.focus, 'focus']].forEach(([k, v, cls]) => {
         if (!v) return; const row = mk('div', cls); row.append(mk('dt', null, k), mk('dd', null, v)); dl.appendChild(row);
       });
       if (dl.childNodes.length) a.appendChild(dl);
@@ -1172,7 +1210,7 @@
     const str = v => (typeof v === 'string') ? v.trim() : '';
     SITE.projects = list.filter(p => p && str(p.title)).map(p => ({
       title: str(p.title), type: P_TYPES.includes(str(p.type)) ? str(p.type) : '', period: str(p.period), role: str(p.role),
-      challenge: str(p.challenge), actions: str(p.actions), result: str(p.result),
+      challenge: str(p.challenge), actions: str(p.actions), result: str(p.result), focus: str(p.focus),
       tools: Array.isArray(p.tools) ? p.tools.map(str).filter(Boolean) : [],
       link: /^https:\/\/\S+$/.test(str(p.link)) ? str(p.link) : '', link_label: str(p.link_label),
       image: /^(\/images\/|https:\/\/)\S+$/.test(str(p.image)) ? str(p.image) : '', image_alt: str(p.image_alt), image_whole: p.image_whole === true
@@ -1237,7 +1275,7 @@
     .then(r => r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)))
     .then(d => { fn(d); announce(); })
     .catch(() => {});
-  const syncCredentials = () => { $('credentials').hidden = !(SITE.education.length || SITE.certifications.length || SITE.skills.length); };
+  const syncCredentials = () => { $('credentials').hidden = !(SITE.education.length || SITE.certifications.length); };
 
   loadJSON('data/profile.json', p => {
     if (!p || typeof p !== 'object' || Array.isArray(p)) return;
@@ -1297,7 +1335,7 @@
       const ul = el('ul', 'chips'); g.items.forEach(t => ul.appendChild(el('li', null, t))); d.appendChild(ul);
       box.appendChild(d);
     });
-    $('skills-wrap').hidden = !SITE.skills.length; syncCredentials();
+    $('expertise').hidden = !SITE.skills.length; announce();
   });
 
   const MS_STATUS = { done: 'Done', current: 'In progress', planned: 'Planned' };
@@ -1554,7 +1592,7 @@
   }
 
   // ---- Typing role line ----
-  const roles = ['Infrastructure and security operations', 'Network and server monitoring', 'Web application firewall (FortiWeb)', 'Data centre (EXIN DCFC)', 'QR phishing research', 'Graduate Technologist (MBOT)'];
+  const roles = ['IT operations and resilient infrastructure', 'Network and server monitoring', 'Endpoint and network security', 'Data centre (EXIN DCFC)', 'Human-centred tools', 'Graduate Technologist (MBOT)'];
   const roleEl = $('role-text');
   if (!reduce) {
     let ri = 0, ci = roles[0].length, del = true;
@@ -1633,19 +1671,19 @@
     },
     whoami() {
       rich([['Syafiq Kassim', 'hi'], [', Gtech.', 'dim']]);
-      line('IT professional: infrastructure and security operations');
+      line('IT operations professional: infrastructure and security monitoring');
       line('Hands-on experience in university IT operations');
       line('EXIN Data Centre Foundation certified');
       line('Graduate Technologist, Malaysia Board of Technologists');
     },
     skills() {
       line('Focus areas', 'cy');
-      line('  Data centre · Infrastructure · Security operations · QR code phishing research');
+      line('  IT operations · Infrastructure monitoring · Security operations · Human-centred tools');
       line('Work with / trained on', 'cy');
-      line('  Nagios Core · Sangfor Cyber Command / Endpoint Secure / Stealth Threat Analytics');
+      line('  Nagios Core · SolarWinds NPM / WPM · Sangfor Cyber Command / Endpoint Secure / Stealth Threat Analytics');
       line('  FortiWeb (WAF) · PAM (PoC) · Sangfor IAG · Active Directory');
       line('  MDR · penetration testing · Vertica · Talend · data centre (DCFC)');
-      go('work');
+      go('expertise');
     },
     research() {
       line('Research: QR code phishing and explainable AI', 'cy');
@@ -1686,7 +1724,7 @@
     },
     theme() { setTheme(isDark() ? 'light' : 'dark'); line('Theme: ' + (isDark() ? 'dark' : 'light'), 'dim'); },
     clear() { out.textContent = ''; },
-    ls() { line('about  projects  research  training  csr  writing  work  contact', 'cy'); },
+    ls() { line('about  expertise  work  projects  research  credentials  training  writing  csr  contact', 'cy'); },
     sudo(args) {
       if (/hire/.test(args)) { line('[sudo] permission granted.', 'hi'); line('Let’s talk: syafiqkassim@gmail.com'); go('contact'); }
       else line('Nice try. This incident will be reported. ;)', 'warn');

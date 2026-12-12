@@ -189,6 +189,11 @@ collections:
         widget: text
         required: false
         hint: The outcome, with numbers if you can (e.g. "Protects 40+ public web applications").
+      - name: focus
+        label: Design focus
+        widget: text
+        required: false
+        hint: Optional. One sentence on how the tool was designed to be easy to use (e.g. fewer steps, one place to look).
       - name: tools
         label: Tools and technologies
         widget: list
@@ -296,7 +301,7 @@ collections:
   - name: skills
     label: Skills
     label_singular: Skill group
-    description: Skill groups shown under Credentials, in the order listed here.
+    description: Skill groups shown in the Expertise section, in the order listed here. Mark skills from training or a PoC in brackets, e.g. "(trained)".
     file: data/skills.json
     identifier_field: group
     summary: "{{group}}"

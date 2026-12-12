@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "group": "Infrastructure and monitoring",
+    "items": [
+      "Nagios Core (network and server monitoring)",
+      "SolarWinds NPM and WPM (previous use)",
+      "Telegram alerting",
+      "Service availability and SLA reporting",
+      "Data centre fundamentals (EXIN DCFC)",
+      "Application performance monitoring (PoC)",
+      "Load balancer installation (support)"
+    ]
+  },
+  {
+    "group": "Network and security operations",
+    "items": [
+      "Sangfor Endpoint Secure",
+      "Sangfor Cyber Command",
+      "Sangfor Stealth Threat Analytics",
+      "FortiWeb WAF (backup administrator)",
+      "First-level incident troubleshooting",
+      "Privileged Access Management (PoC)",
+      "Sangfor IAG (trained)"
+    ]
+  },
+  {
+    "group": "Systems and documentation",
+    "items": [
+      "Device configuration and inventory records",
+      "Availability reports for management",
+      "Incident records and outage tracking",
+      "Active Directory (trained)"
+    ]
+  },
+  {
+    "group": "Lightweight web and automation",
+    "items": [
+      "Google Apps Script",
+      "Google Sheets as a lightweight database",
+      "HTML, CSS and JavaScript",
+      "GitHub Pages and the GitHub API",
+      "Cloudflare DNS",
+      "AI-assisted development (Claude Code)"
+    ]
+  }
+]

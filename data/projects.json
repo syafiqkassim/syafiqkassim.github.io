@@ -6,6 +6,7 @@
     "challenge": "The university's IT operations centre needed continuous visibility of its network and servers, availability tracking against service-level agreements (SLAs), and a quick way to get problems to the people who fix them.",
     "actions": "Deployed and configured Nagios Core (open source) to monitor the university's network devices and servers. Configured the Nagios web interface so the monitoring dashboard is published for operations staff, and built alert notifications to Telegram. Keep device configuration, inventory and monitoring data up to date, and prepare regular availability reports on key information systems for management.",
     "result": "Staff in charge receive alerts on Telegram as problems occur, making it easier to coordinate and assign work to network and Wi-Fi technicians, and management gets regular availability reporting against SLAs.",
+    "focus": "Alerts go to a chat app staff already use, so nobody has to keep watching a dashboard to know something is wrong.",
     "tools": [
       "Nagios Core",
       "Telegram alerts",
@@ -23,6 +24,7 @@
     "challenge": "Staff at the university's IT operations centre needed a single place to follow each network switch outage, from the moment it is reported until the switch is back up, instead of keeping separate manual records.",
     "actions": "Built a web-based system with Google Apps Script, using Google Sheets as its database. Each incident records when it was reported, when the switch went down and when it came back up, so operations staff can follow the progress of every open report.",
     "result": "Switch outage reports are now kept in one central record that all operations staff can view and update, replacing separate manual records.",
+    "focus": "One shared record with the same few fields for every outage, so staff can see the status of each report at a glance instead of piecing it together from separate notes.",
     "tools": [
       "Google Apps Script",
       "Google Sheets",
@@ -80,6 +82,7 @@
     "challenge": "PERISAI, an association for university staff who have children with special needs, needed a public website where the committee could post announcements and update its information without editing code, and where members could check their membership, at no hosting cost.",
     "actions": "Built the site with AI-assisted development using Claude Code: a single-page website on GitHub Pages with sections on the association, its programmes, committee, announcements and contact details. All content lives in one JSON file that committee members edit through a built-in admin panel, which saves changes to the repository through the GitHub API. Added a membership check page backed by Google Sheets and Google Apps Script, and a share page with a poster for each announcement so links preview properly when shared on WhatsApp.",
     "result": "The committee can publish announcements and update committee profiles from the admin panel without touching code, and members can check their membership online.",
+    "focus": "Built for volunteers rather than developers: committee members update content through simple forms, and members check their membership on a single page.",
     "tools": [
       "Claude Code (AI-assisted development)",
       "HTML/CSS/JavaScript",
@@ -99,6 +102,7 @@
     "challenge": "A researcher preparing PhD applications needed a professional online presence to present her research and profile.",
     "actions": "Built the site with AI-assisted development (Claude), with sections for About, Research, Education, Activities, an Etsy shop, Q&A and Contact, in Malay and English. Deployed it on GitHub Pages with a custom domain and Cloudflare DNS, and continue to make changes when the client needs them.",
     "result": "The client now has her own site to promote herself for PhD applications, at no hosting cost.",
+    "focus": "Available in Malay and English, so visitors can read it in the language they are most comfortable with.",
     "tools": [
       "HTML/CSS/JavaScript",
       "GitHub Pages",
