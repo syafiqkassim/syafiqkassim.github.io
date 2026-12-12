@@ -110,7 +110,7 @@ def page(a):
     tags = "".join(f'\n<meta property="article:tag" content="{e(t)}">' for t in (a.get("tags") or []) if isinstance(t, str))
     date = f'\n<meta property="article:published_time" content="{e(a["date"])}">' if a.get("date") else ""
     return f"""<!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
