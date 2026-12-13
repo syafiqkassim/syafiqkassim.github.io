@@ -1,0 +1,7 @@
+{
+  "slug": "static-vs-dynamic-qr-codes-redirect-check-destination",
+  "kicker": "QUISHING · EXPLAINER",
+  "title_html": "Static or Dynamic? What Sits Between a <em>QR Code</em> and the <em>Page</em> You Open",
+  "subtitle": "Why a redirect can hide the real destination",
+  "panel_html": "<div class=\"card\"><div class=\"label\">Two ways to make a code</div><div class=\"row\" style=\"margin-top:14px\"><span>Static</span><span class=\"badge amber\">Final address inside</span></div><div class=\"row\"><span>Dynamic</span><span class=\"badge amber\">Redirect first</span></div><div class=\"flex\" style=\"gap:22px;align-items:center;margin-top:20px\"><div>{{qr}}</div><div class=\"flex col\" style=\"gap:8px;font-size:20px\"><span class=\"t-teal\">Scan → redirect → page</span><span class=\"t-muted\">Read the preview before you tap</span></div></div><div class=\"row warn\" style=\"margin-top:16px\"><span>11% of phishing emails (ESET, H1 2026)</span><span class=\"badge red\">Used QR codes</span></div><div class=\"note\">Source: ESET (Aug 2026); Adobe Express guide</div></div>"
+}
