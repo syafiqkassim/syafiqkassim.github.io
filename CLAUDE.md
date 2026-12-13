@@ -1,6 +1,6 @@
 # syafiqkassim.github.io
 
-Personal website of Syafiq Kassim, Gtech., positioned (Dec 2026) for data centre, infrastructure and cybersecurity roles. Assistant IT Officer (employer not named on the site); EXIN Data Centre Foundation certified. QR code phishing / explainable AI is presented as his research interest (since 2025).
+Personal website of Syafiq Kassim, Gtech., positioned (Dec 2026) for data centre, infrastructure and cybersecurity roles. Assistant IT Officer (employer not named on the site); EXIN Data Centre Foundation certified. His research interest (owner's decision, 13 Dec 2026) is interdisciplinary: IT work and ADHD/neurodiversity. On the site it is framed as "my family has lived experience of ADHD and autism" (owner's choice, 13 Dec 2026): do not write that he himself has ADHD unless he adds it to a specific article; never add details about his child. QR phishing was his earlier focus (2025) and is no longer presented as the main interest. A future PhD in the UK is planned but its field is undecided, so the site does not mention it.
 
 - Live: https://syafiqkassim.uk (custom domain via `CNAME`, set Dec 2026; syafiqkassim.github.io redirects there; GitHub Pages, served from `main`, no build step). Use the .uk domain in all canonical, Open Graph, sitemap, feed and share URLs.
 - The owner usually edits through Claude Code on the web. **Reply to him in Malay**; the website content itself is in **English only**. The owner decided (Nov 2026) not to make the site bilingual: don't add a BM version or language switcher. Official Malay programme names (e.g. in Training) stay as they are.
@@ -62,7 +62,7 @@ Rules:
 - Every factual claim or statistic needs a real, verifiable reference. Never invent sources, figures or DOIs; ask the owner if a source is missing.
 - Write in your own words. Facts and numbers stay exact, but text copied verbatim from sources must be at most 10% of the body (count runs of 8 or more consecutive words that match a source). Use direct quotes rarely, keep them short, put them in quotation marks and cite them. Before publishing, compare the body against each source and rewrite any close phrasing. The owner does not want to be accused of plagiarism.
 - Writing style: clear, for a general audience, British/Malaysian English spelling.
-- Only list study programmes that are in `data/education.json`; describe his research simply as "research" (owner's decision, Dec 2026). The closing research paragraph uses: "QR phishing has been my main research interest since 2025."
+- Only list study programmes that are in `data/education.json`; describe his research simply as "research" (owner's decision, Dec 2026). Older articles end with "QR phishing has been my main research interest since 2025."; leave them as written. New articles that add a research note use: "My research interest is where IT work meets ADHD."
 
 ## Design
 
