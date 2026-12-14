@@ -6,7 +6,27 @@
     <atom:link href="https://syafiqkassim.uk/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Got a Data Breach Notice? What to Check Before You Click</title>
+      <link>https://syafiqkassim.uk/#a-data-breach-notice-what-to-do-next-malaysia</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-data-breach-notice-what-to-do-next-malaysia</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cyber awareness</category>
+      <category>Data breach</category>
+      <category>Malaysia</category>
+      <description>A breach notice from a company you use can itself be a scam. Here is how to confirm it, what to expect next, and what Malaysian rules require of organisations.</description>
+    </item>
+    <item>
+      <title>Do Not Give Your Banking Login to an AI Tool: What Malaysian Banks Advised This Week</title>
+      <link>https://syafiqkassim.uk/#a-banks-warn-ai-agents-banking-credentials-year-end-malaysia</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-banks-warn-ai-agents-banking-credentials-year-end-malaysia</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cyber awareness</category>
+      <category>Malaysia</category>
+      <category>Online banking</category>
+      <description>Malaysia's two bank associations advised customers on 11 December not to give online banking details to AI agents, chatbots or browser extensions. What they said and what to do this year-end.</description>
+    </item>
     <item>
       <title>Static or Dynamic? What Sits Between a QR Code and the Page You Open</title>
       <link>https://syafiqkassim.uk/#a-static-vs-dynamic-qr-codes-redirect-check-destination</link>
