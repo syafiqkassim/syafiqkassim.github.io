@@ -6,7 +6,37 @@
     <atom:link href="https://syafiqkassim.uk/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Do Phone Alerts Break Focus? A Plain Look at a CHI Study</title>
+      <link>https://syafiqkassim.uk/#a-phone-notifications-inattention-adhd-chi-2016-study</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-phone-notifications-inattention-adhd-chi-2016-study</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+      <category>ADHD</category>
+      <category>Neurodiversity</category>
+      <category>Accessibility</category>
+      <description>A well-known CHI study found students reported more inattention when phone alerts were on. This article explains how it was done, what it cannot show about ADHD, and what it means for how apps interrupt us.</description>
+    </item>
+    <item>
+      <title>Is Logging In a Memory Test? Accessible Login and ADHD</title>
+      <link>https://syafiqkassim.uk/#a-accessible-login-adhd-memory-passwords-wcag</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-accessible-login-adhd-memory-passwords-wcag</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <category>ADHD</category>
+      <category>Neurodiversity</category>
+      <category>Usable security</category>
+      <description>Login screens often test memory and copying skills. This article explains what the W3C accessibility rule asks websites to allow, what the NHS says about ADHD and forgetfulness, and how password managers can help.</description>
+    </item>
+    <item>
+      <title>Age Checks for Under-16 Social Media: What Families Should Know</title>
+      <link>https://syafiqkassim.uk/#a-under-16-social-media-age-checks-january-2027-malaysia</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-under-16-social-media-age-checks-january-2027-malaysia</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cyber awareness</category>
+      <category>Malaysia</category>
+      <category>Online safety</category>
+      <description>Malaysia's under-16 social media rule is moving to its next stage, with platform safety plans due on 28 December and age checks expected in early January 2027. Here is what the rule says, what it does not do, and how families can stay safe.</description>
+    </item>
     <item>
       <title>Got a Data Breach Notice? What to Check Before You Click</title>
       <link>https://syafiqkassim.uk/#a-data-breach-notice-what-to-do-next-malaysia</link>
