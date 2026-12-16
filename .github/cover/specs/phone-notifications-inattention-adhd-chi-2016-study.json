@@ -1,0 +1,7 @@
+{
+  "slug": "phone-notifications-inattention-adhd-chi-2016-study",
+  "kicker": "ADHD · RESEARCH EXPLAINED",
+  "title_html": "Do Phone <em>Alerts</em> Break Focus? A Plain Look at a <em>CHI</em> Study",
+  "subtitle": "What it shows, and what it cannot",
+  "panel_html": "<div class=\"card\">\n <div class=\"dash\"><div class=\"flex between\"><span class=\"mono t-muted\" style=\"font-size:16px\">Notifications · example phone</span><span class=\"badge amber\">10 new</span></div>\n <div style=\"font-size:20px;margin-top:14px\">Chat reply</div><div style=\"font-size:20px;margin-top:8px\">Shop sale reminder</div><div style=\"font-size:20px;margin-top:8px\">App update</div></div>\n <div class=\"mono t-muted\" style=\"margin-top:22px;letter-spacing:.2em\">TWO WEEKS · SAME STUDENTS</div>\n <div class=\"flex between\" style=\"margin-top:12px\"><span>Students</span><span class=\"t-amber\">221</span></div>\n <div class=\"flex between\" style=\"margin-top:10px\"><span>Alerts on vs off</span><span class=\"t-amber\">1 week each</span></div>\n <div class=\"note\">Source: Kushlev, Proulx and Dunn, CHI 2016. Self-reported symptoms; not a diagnosis study.</div>\n</div>"
+}
