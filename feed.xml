@@ -6,7 +6,67 @@
     <atom:link href="https://syafiqkassim.uk/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>What Do Software Engineers with ADHD Say Helps? A Plain Look at an ICSE Study</title>
+      <link>https://syafiqkassim.uk/#a-adhd-software-engineers-icse-study-what-helps</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-adhd-software-engineers-icse-study-what-helps</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <category>ADHD</category>
+      <category>Neurodiversity</category>
+      <category>IT work</category>
+      <description>Nineteen software professionals with ADHD described what is hard, what they are good at and what helps. Here is what the 2024 interview study found, where it falls short, and how UK guidance on workplace adjustments fits in.</description>
+    </item>
+    <item>
+      <title>RM15 Million Returned to Scam Victims: Why the First Hours Matter</title>
+      <link>https://syafiqkassim.uk/#a-nsrc-rm15-million-returned-call-997-quickly-malaysia</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-nsrc-rm15-million-returned-call-997-quickly-malaysia</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cyber awareness</category>
+      <category>Malaysia</category>
+      <category>Scam recovery</category>
+      <description>The National Scam Response Centre has returned RM15.02 million to victims since 2022, yet recovery depends on speed and investigation. What the new figures show and what to do first.</description>
+    </item>
+    <item>
+      <title>Remind Me Later? Why Software Updates Are Your Easiest Defence</title>
+      <link>https://syafiqkassim.uk/#a-software-updates-remind-me-later-automatic-updates</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-software-updates-remind-me-later-automatic-updates</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cyber awareness</category>
+      <category>Software updates</category>
+      <category>Account security</category>
+      <description>Switching on automatic updates is one of the simplest ways to stay safer online. Here is what CISA and the UK's NCSC say about updates, and a five-minute routine to set up.</description>
+    </item>
+    <item>
+      <title>Gold Scheme Under Probe: Check Before You Put Money In</title>
+      <link>https://syafiqkassim.uk/#a-gold-investment-scheme-police-probe-check-before-you-invest-malaysia</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-gold-investment-scheme-police-probe-check-before-you-invest-malaysia</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cyber awareness</category>
+      <category>Malaysia</category>
+      <category>Investment scams</category>
+      <description>Police are investigating a suspected gold investment scheme linked to a chain of jewellery shops. Here is what has been reported so far, and how to check an offer before you pay.</description>
+    </item>
+    <item>
+      <title>Neurodivergent People and Scams: The Confidence Gap</title>
+      <link>https://syafiqkassim.uk/#a-neurodivergent-fraud-survey-confidence-gap-uk</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-neurodivergent-fraud-survey-confidence-gap-uk</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+      <category>ADHD</category>
+      <category>Neurodiversity</category>
+      <category>Usable security</category>
+      <description>A UK survey found that neurodivergent people reported fraud more often, and felt very confident at spotting it. Here is what the survey shows, what it cannot show, and what better design could do.</description>
+    </item>
+    <item>
+      <title>Keep It Secret? That Is the Red Flag: Scams Targeting Seniors in Malaysia</title>
+      <link>https://syafiqkassim.uk/#a-online-scams-seniors-4803-cases-family-check-malaysia</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-online-scams-seniors-4803-cases-family-check-malaysia</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cyber awareness</category>
+      <category>Malaysia</category>
+      <category>Scams</category>
+      <description>Police recorded 4,803 online scam cases involving seniors from January to September 2026, with RM347.61 million lost. What the scammers do, and how families can check together.</description>
+    </item>
     <item>
       <title>Do Phone Alerts Break Focus? A Plain Look at a CHI Study</title>
       <link>https://syafiqkassim.uk/#a-phone-notifications-inattention-adhd-chi-2016-study</link>
@@ -16,6 +76,16 @@
       <category>Neurodiversity</category>
       <category>Accessibility</category>
       <description>A well-known CHI study found students reported more inattention when phone alerts were on. This article explains how it was done, what it cannot show about ADHD, and what it means for how apps interrupt us.</description>
+    </item>
+    <item>
+      <title>WhatsApp's New Scam Alert: A Useful Pause, Not a Shield</title>
+      <link>https://syafiqkassim.uk/#a-whatsapp-scam-alert-pause-not-shield-malaysia</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-whatsapp-scam-alert-pause-not-shield-malaysia</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cyber awareness</category>
+      <category>Malaysia</category>
+      <category>WhatsApp scams</category>
+      <description>WhatsApp's new optional Scam Alert pauses chats from unknown senders that look like scams. What it does, what it cannot do, and what to do if you have already paid.</description>
     </item>
     <item>
       <title>Is Logging In a Memory Test? Accessible Login and ADHD</title>
