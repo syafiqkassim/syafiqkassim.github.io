@@ -6,7 +6,17 @@
     <atom:link href="https://syafiqkassim.uk/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Do Dark Patterns Work Differently for People with ADHD? A Plain Look at a CHI 2025 Study</title>
+      <link>https://syafiqkassim.uk/#a-adhd-dark-patterns-social-media-chi-2025-study</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-adhd-dark-patterns-social-media-chi-2025-study</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+      <category>ADHD</category>
+      <category>Neurodiversity</category>
+      <category>Usable security</category>
+      <description>A CHI 2025 study compared people with and without ADHD on tricky sign-up screens. Here is what it found, what it could not show, and what better design looks like.</description>
+    </item>
     <item>
       <title>What Do Software Engineers with ADHD Say Helps? A Plain Look at an ICSE Study</title>
       <link>https://syafiqkassim.uk/#a-adhd-software-engineers-icse-study-what-helps</link>
