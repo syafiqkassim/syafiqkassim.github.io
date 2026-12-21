@@ -62,6 +62,7 @@ Rules:
 - Every factual claim or statistic needs a real, verifiable reference. Never invent sources, figures or DOIs; ask the owner if a source is missing.
 - Write in your own words. Facts and numbers stay exact, but text copied verbatim from sources must be at most 10% of the body (count runs of 8 or more consecutive words that match a source). Use direct quotes rarely, keep them short, put them in quotation marks and cite them. Before publishing, compare the body against each source and rewrite any close phrasing. The owner does not want to be accused of plagiarism.
 - Writing style: clear, for a general audience, British/Malaysian English spelling.
+- Formal, serious tone (owner's decision, 21 Dec 2026). Never open with "Imagine", "Just imagine", "Picture this" or a second-person scenario ("You are...", "Your phone buzzes..."), and never write "This is only a scenario". Open by stating the issue directly; if a concrete situation helps, describe it in the third person. The owner finds the casual style sounds AI-written.
 - Only list study programmes that are in `data/education.json`; describe his research simply as "research" (owner's decision, Dec 2026). Older articles end with "QR phishing has been my main research interest since 2025."; leave them as written. New articles that add a research note use: "My research interest is where IT work meets ADHD."
 
 ## Design
