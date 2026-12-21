@@ -6,7 +6,17 @@
     <atom:link href="https://syafiqkassim.uk/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Does Working Beside Someone Help? A Plain Look at Body Doubling and ADHD</title>
+      <link>https://syafiqkassim.uk/#a-body-doubling-adhd-virtual-reality-study</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-body-doubling-adhd-virtual-reality-study</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <category>ADHD</category>
+      <category>Neurodiversity</category>
+      <category>AI and executive function</category>
+      <description>Body doubling means working next to another person to stay on task. A small virtual reality study with 12 adults with ADHD suggests a benefit, but the evidence is early and limited.</description>
+    </item>
     <item>
       <title>Do Dark Patterns Work Differently for People with ADHD? A Plain Look at a CHI 2025 Study</title>
       <link>https://syafiqkassim.uk/#a-adhd-dark-patterns-social-media-chi-2025-study</link>
