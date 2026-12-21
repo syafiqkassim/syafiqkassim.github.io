@@ -398,6 +398,11 @@
   .article-body h2 { font-size: 1.45rem; font-weight: 700; margin-top: 1rem; }
   .article-body ul { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.5rem; }
   .article-body p, .article-body li { overflow-wrap: break-word; }
+  /* Justified long text (owner's request, Dec 2026); hyphenation keeps gaps small on phones */
+  .article-body p, .article-body li, .reader-summary, .post-item .summary,
+  .content p, .role p, .focus p {
+    text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto;
+  }
   .cite { font-family: var(--mono); font-size: 0.75em; color: var(--accent); vertical-align: 0.25em; }
   .refs { display: grid; gap: 0.75rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
   .refs ol { margin: 0; padding-left: 1.75rem; display: grid; gap: 0.625rem; font-size: 0.9375rem; color: var(--muted); }
