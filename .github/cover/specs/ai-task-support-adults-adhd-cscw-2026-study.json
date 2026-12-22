@@ -1,0 +1,7 @@
+{
+  "slug": "ai-task-support-adults-adhd-cscw-2026-study",
+  "kicker": "ADHD · AI AT WORK",
+  "title_html": "Not Just a <em>To-Do List</em>: What Adults with ADHD Want from <em>AI</em> Task Tools",
+  "subtitle": "A plain look at a CSCW 2026 study",
+  "panel_html": "<div class=\"card\">\n <div class=\"dash\"><div class=\"flex between\"><span class=\"mono t-muted\" style=\"font-size:16px\">Task list · example</span><span class=\"badge amber\">Flexible</span></div>\n <div style=\"font-size:20px;margin-top:14px\">Write the first step</div><div style=\"font-size:20px;margin-top:8px\">Check the notes</div><div style=\"font-size:20px;margin-top:8px\">Short break</div></div>\n <div class=\"mono t-muted\" style=\"margin-top:22px;letter-spacing:.2em\">TWO-PART STUDY</div>\n <div class=\"flex between\" style=\"margin-top:12px\"><span>Interviews</span><span class=\"t-amber\">22 adults</span></div>\n <div class=\"flex between\" style=\"margin-top:10px\"><span>AI design concepts</span><span class=\"t-amber\">13 rated by 20</span></div>\n <div class=\"note\">Source: Chen, Meng and Nie, CSCW 2026 preprint. Self-reported; concepts not tested as real tools.</div>\n</div>"
+}
