@@ -6,7 +6,28 @@
     <atom:link href="https://syafiqkassim.uk/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Articles on cybersecurity, QR code phishing and AI by Syafiq Kassim, Gtech.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Should AI Plan the Day or Help You Think It Through? What a CHI 2026 Study Says About ADHD and Task Management</title>
+      <link>https://syafiqkassim.uk/#a-genai-metacognition-task-management-adhd-chi-2026-study</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-genai-metacognition-task-management-adhd-chi-2026-study</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
+      <category>ADHD</category>
+      <category>Neurodiversity</category>
+      <category>AI and executive function</category>
+      <description>A 2026 CHI study asked 20 university students with ADHD and five experts how generative AI could support task management. The ideas are promising, but no tool was tested and the experts warned about over-reliance.</description>
+    </item>
+    <item>
+      <title>An OTP You Did Not Request: What FMOS Cases Say About Cards and Digital Wallets</title>
+      <link>https://syafiqkassim.uk/#a-wallet-otp-you-did-not-request-fmos-cases-malaysia</link>
+      <guid isPermaLink="true">https://syafiqkassim.uk/#a-wallet-otp-you-did-not-request-fmos-cases-malaysia</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+      <category>Cyber awareness</category>
+      <category>Scams</category>
+      <category>Banking</category>
+      <category>Malaysia</category>
+      <description>A code from your bank that you never asked for can be the first sign of trouble. Cases from the Financial Markets Ombudsman Service show what to do, and what to do if the bank says no.</description>
+    </item>
     <item>
       <title>Before You Paste It: AI Support Tools, ADHD and Work Data</title>
       <link>https://syafiqkassim.uk/#a-shadow-ai-adhd-support-tools-work-data</link>
