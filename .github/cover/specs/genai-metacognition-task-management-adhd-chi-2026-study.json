@@ -1,0 +1,7 @@
+{
+  "slug": "genai-metacognition-task-management-adhd-chi-2026-study",
+  "kicker": "ADHD · EXECUTIVE FUNCTION",
+  "title_html": "Should AI Plan the Day or Help You <em>Think It Through</em>? Task Support and <em>ADHD</em>",
+  "subtitle": "A plain look at a CHI 2026 study",
+  "panel_html": "<div class=\"card\">\n <div class=\"dash\"><div class=\"flex between\"><span class=\"mono t-muted\" style=\"font-size:16px\">Big task · example</span><span class=\"badge amber\">Few steps shown</span></div>\n <div style=\"font-size:20px;margin-top:14px\">Step 1: list what is needed</div><div style=\"font-size:20px;margin-top:8px\">Step 2: draft the outline</div><div style=\"font-size:20px;margin-top:8px\">Step 3: review with a buffer</div></div>\n <div class=\"mono t-muted\" style=\"margin-top:22px;letter-spacing:.2em\">CO-DESIGN STUDY</div>\n <div class=\"flex between\" style=\"margin-top:12px\"><span>Students with ADHD</span><span class=\"t-amber\">20</span></div>\n <div class=\"flex between\" style=\"margin-top:10px\"><span>Expert interviews</span><span class=\"t-amber\">5</span></div>\n <div class=\"note\">Source: Zhu, Yu and Luo, CHI 2026. Design ideas only; no tool was tested.</div>\n</div>"
+}
