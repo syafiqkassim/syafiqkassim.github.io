@@ -20,11 +20,12 @@ articles.sort(key=lambda a: a.get("date") or "", reverse=True)
 
 items = []
 for a in articles:
-    link = SITE + "#a-" + a["slug"]
+    link = SITE + "a/" + a["slug"] + "/"
+    guid = SITE + "#a-" + a["slug"]  # old address, kept as the ID so feed readers don't show old articles as new
     parts = ["    <item>",
              f"      <title>{escape(a['title'])}</title>",
              f"      <link>{escape(link)}</link>",
-             f'      <guid isPermaLink="true">{escape(link)}</guid>']
+             f'      <guid isPermaLink="false">{escape(guid)}</guid>']
     if rfc822(a.get("date")):
         parts.append(f"      <pubDate>{rfc822(a['date'])}</pubDate>")
     for t in a.get("tags") or []:

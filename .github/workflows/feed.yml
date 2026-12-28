@@ -1,10 +1,10 @@
-# Rebuilds feed.xml (RSS) and the per-article share pages (a/<slug>/) whenever articles change,
+# Rebuilds feed.xml (RSS), sitemap.xml and the article pages (a/<slug>/) whenever articles or the design change,
 # including edits made in the CMS, then commits the result.
 name: Update RSS feed and share pages
 on:
   push:
     branches: [main]
-    paths: [data/articles.json, images/articles/**, .github/scripts/**, .github/fonts/**]
+    paths: [data/articles.json, index.html, article.js, images/articles/**, .github/scripts/**, .github/fonts/**]
   workflow_dispatch:
 permissions:
   contents: write
@@ -24,7 +24,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -A feed.xml a
+          git add -A feed.xml sitemap.xml a
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

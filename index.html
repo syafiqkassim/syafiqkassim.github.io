@@ -1022,7 +1022,7 @@
     $('post-empty').hidden = sorted.length > 0;
     sorted.forEach(a => {
       const li = document.createElement('li'); li.className = 'post-item';
-      const link = document.createElement('a'); link.href = '#a-' + a.slug;
+      const link = document.createElement('a'); link.href = '/a/' + a.slug + '/';
       const meta = document.createElement('div'); meta.className = 'meta'; metaInto(meta, a);
       const h = document.createElement('h3'); h.textContent = a.title;
       const src = imageSrc(a);
@@ -1061,8 +1061,8 @@
     resetDelete();
     $('r-status').textContent = '';
     document.title = a.title + ' · Syafiq Kassim';
-    // Share links point at the static page /a/<slug>/ (built by .github/scripts/build_share.py),
-    // which carries this article's link-preview tags and forwards readers to #a-<slug>.
+    // This in-page reader only serves old #a-<slug> links and brand-new articles whose static page
+    // /a/<slug>/ isn't built yet (404.html forwards here). Share links use the static page.
     const shareUrl = 'https://syafiqkassim.uk/a/' + encodeURIComponent(a.slug) + '/';
     $('r-wa').href = 'https://wa.me/?text=' + encodeURIComponent(a.title + ' ' + shareUrl);
     $('r-li').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(shareUrl);
@@ -1720,7 +1720,7 @@
     writing() {
       const a = ((window.SITE && window.SITE.articles) || []).slice().sort((x, y) => (y.date || '').localeCompare(x.date || ''));
       if (!a.length) return line('No articles loaded yet.', 'warn');
-      a.slice(0, 5).forEach(x => rich([['  ' + (x.date || '') + '  ', 'dim'], [x.title, '', '#a-' + x.slug]]));
+      a.slice(0, 5).forEach(x => rich([['  ' + (x.date || '') + '  ', 'dim'], [x.title, '', '/a/' + x.slug + '/']]));
     },
     lab() { line('Opening the QR phishing lab…', 'dim'); go('lab'); },
     contact() {
@@ -1849,7 +1849,7 @@
     const again = el('button', 'btn small', 'Play again'); again.type = 'button';
     again.addEventListener('click', () => { r = 0; score = 0; results = []; showRound(); });
     const qa = ((window.SITE && window.SITE.articles) || []).find(x => /qr/i.test(x.slug || ''));
-    const read = el('a', 'btn primary small', qa ? 'Read my article on QR phishing' : 'Read my articles'); read.href = qa ? '#a-' + qa.slug : '#writing';
+    const read = el('a', 'btn primary small', qa ? 'Read my article on QR phishing' : 'Read my articles'); read.href = qa ? '/a/' + qa.slug + '/' : '#writing';
     const acts = el('div', 'lab-actions'); acts.append(read, again);
     labBody.append(head, acts);
   }
